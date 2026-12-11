@@ -1,0 +1,766 @@
+[
+  {
+    "id": "6A01",
+    "grade": 6,
+    "strand": "algebra",
+    "title": {
+      "vi": "Tập hợp, số tự nhiên, ghi số",
+      "en": "Sets and natural numbers"
+    },
+    "planVI": "Tập hợp, thứ tự, phép tính, lũy thừa, thứ tự thực hiện",
+    "activitiesVI": "Trục số; ghép thẻ; phép tính từng bước",
+    "lessonIds": []
+  },
+  {
+    "id": "6A02",
+    "grade": 6,
+    "strand": "algebra",
+    "title": {
+      "vi": "Tính chia hết",
+      "en": "Divisibility"
+    },
+    "planVI": "Dấu hiệu chia hết, số nguyên tố, hợp số, phân tích thừa số",
+    "activitiesVI": "Cây thừa số; sàng số nguyên tố",
+    "lessonIds": []
+  },
+  {
+    "id": "6A03",
+    "grade": 6,
+    "strand": "algebra",
+    "title": {
+      "vi": "Ước và bội",
+      "en": "Factors and multiples"
+    },
+    "planVI": "Ước chung, bội chung, ƯCLN, BCNN",
+    "activitiesVI": "Nhóm đồ vật; lịch lặp lại",
+    "lessonIds": []
+  },
+  {
+    "id": "6A04",
+    "grade": 6,
+    "strand": "algebra",
+    "title": {
+      "vi": "Số nguyên",
+      "en": "Integers"
+    },
+    "planVI": "Số đối, thứ tự, cộng trừ nhân chia, quy tắc dấu",
+    "activitiesVI": "Trục số động; nhiệt độ",
+    "lessonIds": [
+      "integers"
+    ]
+  },
+  {
+    "id": "6A05",
+    "grade": 6,
+    "strand": "algebra",
+    "title": {
+      "vi": "Phân số",
+      "en": "Fractions"
+    },
+    "planVI": "Phân số bằng nhau, so sánh, phép tính, hỗn số",
+    "activitiesVI": "Thanh phân số, quy đồng, lỗi sai",
+    "lessonIds": [
+      "fractions"
+    ]
+  },
+  {
+    "id": "6A06",
+    "grade": 6,
+    "strand": "algebra",
+    "title": {
+      "vi": "Số thập phân",
+      "en": "Decimals"
+    },
+    "planVI": "So sánh, phép tính, làm tròn, ước lượng",
+    "activitiesVI": "Trục thập phân, mua bán",
+    "lessonIds": []
+  },
+  {
+    "id": "6A07",
+    "grade": 6,
+    "strand": "algebra",
+    "title": {
+      "vi": "Tỉ số, phần trăm",
+      "en": "Ratios and percentages"
+    },
+    "planVI": "Tỉ số, phần trăm, tính giá trị phân số",
+    "activitiesVI": "Thanh phần trăm; giảm giá",
+    "lessonIds": []
+  },
+  {
+    "id": "6G01",
+    "grade": 6,
+    "strand": "geometry",
+    "title": {
+      "vi": "Hình phẳng thực tiễn",
+      "en": "Everyday plane shapes"
+    },
+    "planVI": "Tam giác đều, vuông, lục giác đều, chữ nhật, thoi, bình hành, thang cân",
+    "activitiesVI": "Nhận diện, kéo thả, ghép hình",
+    "lessonIds": []
+  },
+  {
+    "id": "6G02",
+    "grade": 6,
+    "strand": "geometry",
+    "title": {
+      "vi": "Chu vi, diện tích",
+      "en": "Perimeter and area"
+    },
+    "planVI": "Công thức và bài toán ghép hình",
+    "activitiesVI": "Cắt ghép, lưới ô vuông",
+    "lessonIds": []
+  },
+  {
+    "id": "6G03",
+    "grade": 6,
+    "strand": "geometry",
+    "title": {
+      "vi": "Đối xứng",
+      "en": "Symmetry"
+    },
+    "planVI": "Trục đối xứng, tâm đối xứng",
+    "activitiesVI": "Gương ảo, hoa văn thổ cẩm",
+    "lessonIds": [
+      "symmetry"
+    ]
+  },
+  {
+    "id": "6G04",
+    "grade": 6,
+    "strand": "geometry",
+    "title": {
+      "vi": "Điểm, đường thẳng, tia",
+      "en": "Points, lines and rays"
+    },
+    "planVI": "Điểm thuộc đường thẳng, thẳng hàng, tia, đường song song/cắt nhau",
+    "activitiesVI": "Dựng hình, kéo điểm",
+    "lessonIds": []
+  },
+  {
+    "id": "6G05",
+    "grade": 6,
+    "strand": "geometry",
+    "title": {
+      "vi": "Đoạn thẳng, trung điểm",
+      "en": "Segments and midpoints"
+    },
+    "planVI": "Độ dài, so sánh, trung điểm",
+    "activitiesVI": "Thước kẻ ảo",
+    "lessonIds": []
+  },
+  {
+    "id": "6G06",
+    "grade": 6,
+    "strand": "geometry",
+    "title": {
+      "vi": "Góc",
+      "en": "Angles"
+    },
+    "planVI": "Góc, số đo, góc nhọn/vuông/tù/bẹt",
+    "activitiesVI": "Thước đo góc ảo",
+    "lessonIds": []
+  },
+  {
+    "id": "6D01",
+    "grade": 6,
+    "strand": "data",
+    "title": {
+      "vi": "Thống kê",
+      "en": "Statistics"
+    },
+    "planVI": "Thu thập, phân loại, bảng, biểu đồ tranh/cột/cột kép",
+    "activitiesVI": "Vẽ biểu đồ từ dữ liệu",
+    "lessonIds": []
+  },
+  {
+    "id": "6D02",
+    "grade": 6,
+    "strand": "data",
+    "title": {
+      "vi": "Xác suất thực nghiệm",
+      "en": "Experimental probability"
+    },
+    "planVI": "Kết quả có thể, sự kiện, tần suất",
+    "activitiesVI": "Tung đồng xu, xúc xắc",
+    "lessonIds": [
+      "probability"
+    ]
+  },
+  {
+    "id": "7A01",
+    "grade": 7,
+    "strand": "algebra",
+    "title": {
+      "vi": "Số hữu tỉ",
+      "en": "Rational numbers"
+    },
+    "planVI": "Biểu diễn, so sánh, cộng trừ nhân chia",
+    "activitiesVI": "Trục số, phép tính từng bước",
+    "lessonIds": []
+  },
+  {
+    "id": "7A02",
+    "grade": 7,
+    "strand": "algebra",
+    "title": {
+      "vi": "Lũy thừa",
+      "en": "Powers"
+    },
+    "planVI": "Quy tắc lũy thừa, thứ tự phép tính",
+    "activitiesVI": "Ghép công thức, phát hiện lỗi",
+    "lessonIds": []
+  },
+  {
+    "id": "7A03",
+    "grade": 7,
+    "strand": "algebra",
+    "title": {
+      "vi": "Số thực",
+      "en": "Real numbers"
+    },
+    "planVI": "Số vô tỉ, căn bậc hai số học, giá trị tuyệt đối, làm tròn",
+    "activitiesVI": "Trục số, ô vuông diện tích",
+    "lessonIds": []
+  },
+  {
+    "id": "7A04",
+    "grade": 7,
+    "strand": "algebra",
+    "title": {
+      "vi": "Tỉ lệ thức",
+      "en": "Proportions"
+    },
+    "planVI": "Tính chất, dãy tỉ số bằng nhau",
+    "activitiesVI": "Bảng tỉ lệ, chia theo tỉ lệ",
+    "lessonIds": [
+      "proportion"
+    ]
+  },
+  {
+    "id": "7A05",
+    "grade": 7,
+    "strand": "algebra",
+    "title": {
+      "vi": "Đại lượng tỉ lệ",
+      "en": "Direct and inverse proportion"
+    },
+    "planVI": "Tỉ lệ thuận/nghịch và bài toán ứng dụng",
+    "activitiesVI": "Thanh trượt, bảng giá trị",
+    "lessonIds": []
+  },
+  {
+    "id": "7A06",
+    "grade": 7,
+    "strand": "algebra",
+    "title": {
+      "vi": "Biểu thức đại số",
+      "en": "Algebraic expressions"
+    },
+    "planVI": "Biểu thức, giá trị, đa thức một biến, nghiệm",
+    "activitiesVI": "Thay biến, kiểm tra nghiệm",
+    "lessonIds": []
+  },
+  {
+    "id": "7A07",
+    "grade": 7,
+    "strand": "algebra",
+    "title": {
+      "vi": "Đa thức một biến",
+      "en": "Polynomials in one variable"
+    },
+    "planVI": "Cộng, trừ, nhân, chia đa thức",
+    "activitiesVI": "Thẻ hệ số, biến đổi từng bước",
+    "lessonIds": []
+  },
+  {
+    "id": "7G01",
+    "grade": 7,
+    "strand": "geometry",
+    "title": {
+      "vi": "Góc đặc biệt",
+      "en": "Special angles"
+    },
+    "planVI": "Góc kề bù, đối đỉnh, tia phân giác",
+    "activitiesVI": "Đo góc tương tác",
+    "lessonIds": []
+  },
+  {
+    "id": "7G02",
+    "grade": 7,
+    "strand": "geometry",
+    "title": {
+      "vi": "Đường song song",
+      "en": "Parallel lines"
+    },
+    "planVI": "Dấu hiệu, tính chất, tiên đề Euclid; định lý và chứng minh",
+    "activitiesVI": "Đường cắt động, góc so le",
+    "lessonIds": []
+  },
+  {
+    "id": "7G03",
+    "grade": 7,
+    "strand": "geometry",
+    "title": {
+      "vi": "Tam giác",
+      "en": "Triangles"
+    },
+    "planVI": "Tổng góc, bằng nhau c.c.c/c.g.c/g.c.g, tam giác vuông",
+    "activitiesVI": "Xoay, lật, chồng hình",
+    "lessonIds": [
+      "triangles"
+    ]
+  },
+  {
+    "id": "7G04",
+    "grade": 7,
+    "strand": "geometry",
+    "title": {
+      "vi": "Tam giác cân",
+      "en": "Isosceles triangles"
+    },
+    "planVI": "Tính chất, dấu hiệu, quan hệ góc và cạnh",
+    "activitiesVI": "Kéo đỉnh, đo góc",
+    "lessonIds": []
+  },
+  {
+    "id": "7G05",
+    "grade": 7,
+    "strand": "geometry",
+    "title": {
+      "vi": "Bất đẳng thức tam giác",
+      "en": "Triangle inequality"
+    },
+    "planVI": "Quan hệ ba cạnh, khoảng cách, đường vuông góc/xiên",
+    "activitiesVI": "Thử dựng tam giác",
+    "lessonIds": []
+  },
+  {
+    "id": "7G06",
+    "grade": 7,
+    "strand": "geometry",
+    "title": {
+      "vi": "Các đường đặc biệt",
+      "en": "Special lines in a triangle"
+    },
+    "planVI": "Trung tuyến, phân giác, trung trực, đường cao; đồng quy",
+    "activitiesVI": "Bốn tâm/điểm đặc biệt",
+    "lessonIds": []
+  },
+  {
+    "id": "7G07",
+    "grade": 7,
+    "strand": "geometry",
+    "title": {
+      "vi": "Hình khối",
+      "en": "Solids"
+    },
+    "planVI": "Hộp chữ nhật, lập phương, lăng trụ đứng; diện tích, thể tích",
+    "activitiesVI": "Xoay và khai triển 3D",
+    "lessonIds": [
+      "solids"
+    ]
+  },
+  {
+    "id": "7D01",
+    "grade": 7,
+    "strand": "data",
+    "title": {
+      "vi": "Thống kê",
+      "en": "Statistics"
+    },
+    "planVI": "Thu thập, phân tích dữ liệu, biểu đồ quạt và đoạn thẳng",
+    "activitiesVI": "Biểu đồ tương tác",
+    "lessonIds": [
+      "data"
+    ]
+  },
+  {
+    "id": "7D02",
+    "grade": 7,
+    "strand": "data",
+    "title": {
+      "vi": "Xác suất",
+      "en": "Probability"
+    },
+    "planVI": "Biến cố và xác suất đơn giản",
+    "activitiesVI": "Mô phỏng trò chơi công bằng",
+    "lessonIds": []
+  },
+  {
+    "id": "8A01",
+    "grade": 8,
+    "strand": "algebra",
+    "title": {
+      "vi": "Đơn thức, đa thức",
+      "en": "Monomials and polynomials"
+    },
+    "planVI": "Nhiều biến, thu gọn, bậc, cộng trừ nhân và chia đơn thức phù hợp",
+    "activitiesVI": "Thẻ đơn thức, phân phối",
+    "lessonIds": []
+  },
+  {
+    "id": "8A02",
+    "grade": 8,
+    "strand": "algebra",
+    "title": {
+      "vi": "Hằng đẳng thức",
+      "en": "Algebraic identities"
+    },
+    "planVI": "Bảy hằng đẳng thức, khai triển, nhận dạng",
+    "activitiesVI": "Mô hình diện tích, khối lập phương",
+    "lessonIds": [
+      "identity"
+    ]
+  },
+  {
+    "id": "8A03",
+    "grade": 8,
+    "strand": "algebra",
+    "title": {
+      "vi": "Phân tích nhân tử",
+      "en": "Factorisation"
+    },
+    "planVI": "Đặt nhân tử chung, nhóm, dùng hằng đẳng thức",
+    "activitiesVI": "Ghép thẻ, nhiều cách giải",
+    "lessonIds": []
+  },
+  {
+    "id": "8A04",
+    "grade": 8,
+    "strand": "algebra",
+    "title": {
+      "vi": "Phân thức",
+      "en": "Algebraic fractions"
+    },
+    "planVI": "Điều kiện xác định, rút gọn, quy đồng, phép tính",
+    "activitiesVI": "So sánh biểu thức, gợi ý lỗi",
+    "lessonIds": []
+  },
+  {
+    "id": "8A05",
+    "grade": 8,
+    "strand": "algebra",
+    "title": {
+      "vi": "Phương trình bậc nhất",
+      "en": "Linear equations"
+    },
+    "planVI": "Giải phương trình một ẩn, bài toán lập phương trình",
+    "activitiesVI": "Cân hai vế, bài thực tế",
+    "lessonIds": [
+      "equation"
+    ]
+  },
+  {
+    "id": "8A06",
+    "grade": 8,
+    "strand": "algebra",
+    "title": {
+      "vi": "Hàm số",
+      "en": "Functions"
+    },
+    "planVI": "Tọa độ, giá trị, hàm số bậc nhất, đồ thị, hệ số góc",
+    "activitiesVI": "Đồ thị động, thay hệ số",
+    "lessonIds": [
+      "linear"
+    ]
+  },
+  {
+    "id": "8G01",
+    "grade": 8,
+    "strand": "geometry",
+    "title": {
+      "vi": "Tứ giác",
+      "en": "Quadrilaterals"
+    },
+    "planVI": "Tổng góc, thang cân, bình hành, chữ nhật, thoi, vuông",
+    "activitiesVI": "Cây phân loại, kéo đỉnh",
+    "lessonIds": []
+  },
+  {
+    "id": "8G02",
+    "grade": 8,
+    "strand": "geometry",
+    "title": {
+      "vi": "Pythagore",
+      "en": "Pythagoras"
+    },
+    "planVI": "Định lý thuận/đảo, tính cạnh",
+    "activitiesVI": "Cắt ghép và đo cạnh",
+    "lessonIds": [
+      "pythagoras"
+    ]
+  },
+  {
+    "id": "8G03",
+    "grade": 8,
+    "strand": "geometry",
+    "title": {
+      "vi": "Thalès",
+      "en": "Thales theorem"
+    },
+    "planVI": "Định lý, đảo, hệ quả; đường trung bình",
+    "activitiesVI": "Đường song song động",
+    "lessonIds": []
+  },
+  {
+    "id": "8G04",
+    "grade": 8,
+    "strand": "geometry",
+    "title": {
+      "vi": "Đường phân giác",
+      "en": "Angle bisectors"
+    },
+    "planVI": "Tính chất đường phân giác tam giác",
+    "activitiesVI": "Thay đổi cạnh, đo tỉ số",
+    "lessonIds": []
+  },
+  {
+    "id": "8G05",
+    "grade": 8,
+    "strand": "geometry",
+    "title": {
+      "vi": "Tam giác đồng dạng",
+      "en": "Similar triangles"
+    },
+    "planVI": "Các trường hợp đồng dạng, tam giác vuông",
+    "activitiesVI": "Phóng/thu, kiểm tra tỉ lệ",
+    "lessonIds": []
+  },
+  {
+    "id": "8G06",
+    "grade": 8,
+    "strand": "geometry",
+    "title": {
+      "vi": "Hình chóp đều",
+      "en": "Regular pyramids"
+    },
+    "planVI": "Chóp tam giác/tứ giác đều, diện tích xung quanh, thể tích",
+    "activitiesVI": "Xoay, khai triển, thay chiều cao",
+    "lessonIds": []
+  },
+  {
+    "id": "8D01",
+    "grade": 8,
+    "strand": "data",
+    "title": {
+      "vi": "Thống kê",
+      "en": "Statistics"
+    },
+    "planVI": "Thu thập, biểu diễn, chọn biểu đồ, phân tích dữ liệu",
+    "activitiesVI": "So sánh biểu đồ",
+    "lessonIds": []
+  },
+  {
+    "id": "8D02",
+    "grade": 8,
+    "strand": "data",
+    "title": {
+      "vi": "Xác suất",
+      "en": "Probability"
+    },
+    "planVI": "Xác suất lý thuyết và thực nghiệm trong tình huống đơn giản",
+    "activitiesVI": "Mô phỏng và so sánh",
+    "lessonIds": []
+  },
+  {
+    "id": "9A01",
+    "grade": 9,
+    "strand": "algebra",
+    "title": {
+      "vi": "Phương trình, hệ",
+      "en": "Equations and systems"
+    },
+    "planVI": "Bậc nhất hai ẩn; phương pháp thế/cộng, lập hệ",
+    "activitiesVI": "Giao điểm hai đường thẳng",
+    "lessonIds": [
+      "systems"
+    ]
+  },
+  {
+    "id": "9A02",
+    "grade": 9,
+    "strand": "algebra",
+    "title": {
+      "vi": "Phương trình quy về bậc nhất",
+      "en": "Equations reducible to linear form"
+    },
+    "planVI": "Phương trình tích, chứa ẩn ở mẫu, điều kiện",
+    "activitiesVI": "Gợi ý điều kiện xác định",
+    "lessonIds": []
+  },
+  {
+    "id": "9A03",
+    "grade": 9,
+    "strand": "algebra",
+    "title": {
+      "vi": "Bất đẳng thức, bất phương trình",
+      "en": "Inequalities"
+    },
+    "planVI": "Tính chất, giải bất phương trình bậc nhất",
+    "activitiesVI": "Trục số miền nghiệm",
+    "lessonIds": []
+  },
+  {
+    "id": "9A04",
+    "grade": 9,
+    "strand": "algebra",
+    "title": {
+      "vi": "Căn thức",
+      "en": "Radicals"
+    },
+    "planVI": "Căn bậc hai, bậc ba; biến đổi, rút gọn",
+    "activitiesVI": "Diện tích, điều kiện căn",
+    "lessonIds": []
+  },
+  {
+    "id": "9A05",
+    "grade": 9,
+    "strand": "algebra",
+    "title": {
+      "vi": "Hàm số y = ax²",
+      "en": "The quadratic function"
+    },
+    "planVI": "Đồ thị, tính chất, thay đổi hệ số",
+    "activitiesVI": "Parabol động",
+    "lessonIds": []
+  },
+  {
+    "id": "9A06",
+    "grade": 9,
+    "strand": "algebra",
+    "title": {
+      "vi": "Phương trình bậc hai",
+      "en": "Quadratic equations"
+    },
+    "planVI": "Nghiệm, công thức, biệt thức, Viète và ứng dụng",
+    "activitiesVI": "Đồ thị và nghiệm",
+    "lessonIds": [
+      "quadratic"
+    ]
+  },
+  {
+    "id": "9G01",
+    "grade": 9,
+    "strand": "geometry",
+    "title": {
+      "vi": "Lượng giác",
+      "en": "Trigonometry"
+    },
+    "planVI": "Sin, cos, tan, cot; hệ thức cạnh và góc",
+    "activitiesVI": "Tam giác vuông, đo chiều cao",
+    "lessonIds": [
+      "trigonometry"
+    ]
+  },
+  {
+    "id": "9G02",
+    "grade": 9,
+    "strand": "geometry",
+    "title": {
+      "vi": "Đường tròn",
+      "en": "Circles"
+    },
+    "planVI": "Tâm, bán kính, dây, đường kính, đối xứng",
+    "activitiesVI": "Kéo dây, đo bán kính",
+    "lessonIds": []
+  },
+  {
+    "id": "9G03",
+    "grade": 9,
+    "strand": "geometry",
+    "title": {
+      "vi": "Vị trí tương đối",
+      "en": "Relative positions"
+    },
+    "planVI": "Đường thẳng/đường tròn, tiếp tuyến, hai đường tròn",
+    "activitiesVI": "Thay khoảng cách, tiếp xúc",
+    "lessonIds": []
+  },
+  {
+    "id": "9G04",
+    "grade": 9,
+    "strand": "geometry",
+    "title": {
+      "vi": "Góc, cung",
+      "en": "Angles and arcs"
+    },
+    "planVI": "Góc ở tâm, nội tiếp; độ dài cung, diện tích quạt",
+    "activitiesVI": "Di chuyển điểm, đo góc",
+    "lessonIds": [
+      "circles"
+    ]
+  },
+  {
+    "id": "9G05",
+    "grade": 9,
+    "strand": "geometry",
+    "title": {
+      "vi": "Nội tiếp, ngoại tiếp",
+      "en": "Inscribed and circumscribed circles"
+    },
+    "planVI": "Đường tròn tam giác, tứ giác nội tiếp",
+    "activitiesVI": "Tìm tâm, chứng minh từng bước",
+    "lessonIds": []
+  },
+  {
+    "id": "9G06",
+    "grade": 9,
+    "strand": "geometry",
+    "title": {
+      "vi": "Đa giác đều, phép quay",
+      "en": "Regular polygons and rotation"
+    },
+    "planVI": "Nhận diện, đối xứng quay, ứng dụng",
+    "activitiesVI": "Xoay hoa văn",
+    "lessonIds": []
+  },
+  {
+    "id": "9G07",
+    "grade": 9,
+    "strand": "geometry",
+    "title": {
+      "vi": "Hình trụ, nón, cầu",
+      "en": "Cylinders, cones and spheres"
+    },
+    "planVI": "Diện tích, thể tích và ứng dụng",
+    "activitiesVI": "Mô hình 3D, khai triển phù hợp",
+    "lessonIds": []
+  },
+  {
+    "id": "9D01",
+    "grade": 9,
+    "strand": "data",
+    "title": {
+      "vi": "Thống kê",
+      "en": "Statistics"
+    },
+    "planVI": "Tần số, tần số tương đối, bảng/biểu đồ, ghép nhóm phù hợp",
+    "activitiesVI": "Phân tích bảng dữ liệu",
+    "lessonIds": []
+  },
+  {
+    "id": "9D02",
+    "grade": 9,
+    "strand": "data",
+    "title": {
+      "vi": "Xác suất",
+      "en": "Probability"
+    },
+    "planVI": "Không gian mẫu, biến cố, xác suất",
+    "activitiesVI": "Liệt kê kết quả và mô phỏng",
+    "lessonIds": []
+  },
+  {
+    "id": "9X01",
+    "grade": 9,
+    "strand": "extension",
+    "title": {
+      "vi": "Ôn thi lớp 10 (bổ sung)",
+      "en": "Grade 10 entrance preparation"
+    },
+    "planVI": "Đại số, hình học, bài thực tế, đề tổng hợp",
+    "activitiesVI": "Lộ trình theo dạng bài",
+    "lessonIds": []
+  }
+]

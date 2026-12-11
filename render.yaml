@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: mathbridge-thcs
+    runtime: static
+    buildCommand: echo "Static application - no build required"
+    staticPublishPath: .

@@ -1,0 +1,3992 @@
+[
+  {
+    "id": "integers-q1",
+    "lesson": "integers",
+    "grade": 6,
+    "skill": "integers",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "−3 + 7 = ?",
+      "en": "−3 + 7 = ?"
+    },
+    "answer": 4,
+    "explanation": {
+      "vi": "Đi sang phải 7 đơn vị từ −3, đến 4.",
+      "en": "Move 7 units right from −3 to 4."
+    },
+    "errorTags": [
+      "signed-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "-3+7",
+    "reviewFocus": {
+      "vi": "Quy tắc dấu và chiều trên trục số",
+      "en": "Signs and number-line direction"
+    }
+  },
+  {
+    "id": "integers-q2",
+    "lesson": "integers",
+    "grade": 6,
+    "skill": "integers",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "5 − (−2) = ?",
+      "en": "5 − (−2) = ?"
+    },
+    "answer": 7,
+    "explanation": {
+      "vi": "Trừ số âm là cộng số đối: 5 + 2 = 7.",
+      "en": "Subtract the negative: 5+2=7."
+    },
+    "errorTags": [
+      "signed-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "5-(-2)",
+    "reviewFocus": {
+      "vi": "Quy tắc dấu và chiều trên trục số",
+      "en": "Signs and number-line direction"
+    }
+  },
+  {
+    "id": "integers-q3",
+    "lesson": "integers",
+    "grade": 6,
+    "skill": "integers",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "−4 × 3 = ?",
+      "en": "−4 × 3 = ?"
+    },
+    "answer": -12,
+    "explanation": {
+      "vi": "Âm nhân dương cho âm: −12.",
+      "en": "Negative times positive is negative: −12."
+    },
+    "errorTags": [
+      "signed-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "-4*3",
+    "reviewFocus": {
+      "vi": "Quy tắc dấu và chiều trên trục số",
+      "en": "Signs and number-line direction"
+    }
+  },
+  {
+    "id": "integers-q4",
+    "lesson": "integers",
+    "grade": 6,
+    "skill": "integers",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Nhiệt độ −2°C giảm 5°C. Kết quả (°C)?",
+      "en": "−2°C falls by 5°C. Final temperature (°C)?"
+    },
+    "answer": -7,
+    "explanation": {
+      "vi": "−2−5=−7°C.",
+      "en": "−2−5=−7°C."
+    },
+    "errorTags": [
+      "signed-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "-2-5",
+    "reviewFocus": {
+      "vi": "Quy tắc dấu và chiều trên trục số",
+      "en": "Signs and number-line direction"
+    }
+  },
+  {
+    "id": "integers-q5",
+    "lesson": "integers",
+    "grade": 6,
+    "skill": "integers",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Số nào nhỏ nhất?",
+      "en": "Which number is smallest?"
+    },
+    "options": [
+      {
+        "vi": "−1",
+        "en": "−1"
+      },
+      {
+        "vi": "0",
+        "en": "0"
+      },
+      {
+        "vi": "3",
+        "en": "3"
+      },
+      {
+        "vi": "−5",
+        "en": "−5"
+      }
+    ],
+    "answer": 3,
+    "explanation": {
+      "vi": "Số xa nhất về bên trái là −5.",
+      "en": "The leftmost number is −5."
+    },
+    "errorTags": [
+      "signed-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Quy tắc dấu và chiều trên trục số",
+      "en": "Signs and number-line direction"
+    }
+  },
+  {
+    "id": "integers-q6",
+    "lesson": "integers",
+    "grade": 6,
+    "skill": "integers",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "−2−3=1 sai ở đâu?",
+      "en": "What is wrong with −2−3=1?"
+    },
+    "options": [
+      {
+        "vi": "Mọi kết quả phải dương",
+        "en": "All results must be positive"
+      },
+      {
+        "vi": "Đã đổi phép trừ thành cộng 3",
+        "en": "Subtraction was changed into adding 3"
+      },
+      {
+        "vi": "Không có lỗi",
+        "en": "No error"
+      }
+    ],
+    "answer": 1,
+    "explanation": {
+      "vi": "Trừ 3 phải đi sang trái, kết quả −5.",
+      "en": "Subtracting 3 moves left; the result is −5."
+    },
+    "errorTags": [
+      "signed-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Quy tắc dấu và chiều trên trục số",
+      "en": "Signs and number-line direction"
+    }
+  },
+  {
+    "id": "integers-q7",
+    "lesson": "integers",
+    "grade": 6,
+    "skill": "integers",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "−6 − (−9) + (−2) = ?",
+      "en": "−6 − (−9) + (−2) = ?"
+    },
+    "answer": 1,
+    "explanation": {
+      "vi": "−6+9−2=1.",
+      "en": "−6+9−2=1."
+    },
+    "errorTags": [
+      "signed-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "-6-(-9)+(-2)",
+    "reviewFocus": {
+      "vi": "Quy tắc dấu và chiều trên trục số",
+      "en": "Signs and number-line direction"
+    }
+  },
+  {
+    "id": "integers-q8",
+    "lesson": "integers",
+    "grade": 6,
+    "skill": "integers",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Một số cộng −8 được −3. Số đó?",
+      "en": "A number plus −8 is −3. Find it."
+    },
+    "answer": 5,
+    "explanation": {
+      "vi": "x−8=−3 nên x=5.",
+      "en": "x−8=−3, so x=5."
+    },
+    "errorTags": [
+      "signed-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "-3+8",
+    "reviewFocus": {
+      "vi": "Quy tắc dấu và chiều trên trục số",
+      "en": "Signs and number-line direction"
+    }
+  },
+  {
+    "id": "fractions-q1",
+    "lesson": "fractions",
+    "grade": 6,
+    "skill": "fractions",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "1/2 + 1/3 = ? (nhập phân số)",
+      "en": "1/2 + 1/3 = ? (enter a fraction)"
+    },
+    "answer": 0.8333333333333334,
+    "explanation": {
+      "vi": "3/6+2/6=5/6; không cộng mẫu.",
+      "en": "3/6+2/6=5/6; do not add denominators."
+    },
+    "errorTags": [
+      "same-whole-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "1/2+1/3",
+    "reviewFocus": {
+      "vi": "Cùng đơn vị, quy đồng và phép tính phân số",
+      "en": "Same whole, common denominators and fraction operations"
+    }
+  },
+  {
+    "id": "fractions-q2",
+    "lesson": "fractions",
+    "grade": 6,
+    "skill": "fractions",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "3/4 − 1/6 = ?",
+      "en": "3/4 − 1/6 = ?"
+    },
+    "answer": 0.5833333333333334,
+    "explanation": {
+      "vi": "9/12−2/12=7/12.",
+      "en": "9/12−2/12=7/12."
+    },
+    "errorTags": [
+      "same-whole-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "3/4-1/6",
+    "reviewFocus": {
+      "vi": "Cùng đơn vị, quy đồng và phép tính phân số",
+      "en": "Same whole, common denominators and fraction operations"
+    }
+  },
+  {
+    "id": "fractions-q3",
+    "lesson": "fractions",
+    "grade": 6,
+    "skill": "fractions",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "2/3 × 3/5 = ?",
+      "en": "2/3 × 3/5 = ?"
+    },
+    "answer": 0.4,
+    "explanation": {
+      "vi": "Nhân tử và mẫu: 6/15=2/5.",
+      "en": "Multiply numerators and denominators: 6/15=2/5."
+    },
+    "errorTags": [
+      "same-whole-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2/3*3/5",
+    "reviewFocus": {
+      "vi": "Cùng đơn vị, quy đồng và phép tính phân số",
+      "en": "Same whole, common denominators and fraction operations"
+    }
+  },
+  {
+    "id": "fractions-q4",
+    "lesson": "fractions",
+    "grade": 6,
+    "skill": "fractions",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "1/2 ÷ 3/4 = ?",
+      "en": "1/2 ÷ 3/4 = ?"
+    },
+    "answer": 0.6666666666666666,
+    "explanation": {
+      "vi": "Nhân nghịch đảo: (1/2)×(4/3)=2/3.",
+      "en": "Multiply by the reciprocal: (1/2)×(4/3)=2/3."
+    },
+    "errorTags": [
+      "same-whole-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(1/2)/(3/4)",
+    "reviewFocus": {
+      "vi": "Cùng đơn vị, quy đồng và phép tính phân số",
+      "en": "Same whole, common denominators and fraction operations"
+    }
+  },
+  {
+    "id": "fractions-q5",
+    "lesson": "fractions",
+    "grade": 6,
+    "skill": "fractions",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Vì sao 1/2+1/3 không bằng 2/5?",
+      "en": "Why is 1/2+1/3 not 2/5?"
+    },
+    "options": [
+      {
+        "vi": "Vì mẫu phải bằng 5",
+        "en": "The denominator must be 5"
+      },
+      {
+        "vi": "Hai phần khác kích thước",
+        "en": "The parts have different sizes"
+      },
+      {
+        "vi": "Vì không được cộng phân số",
+        "en": "Fractions cannot be added"
+      }
+    ],
+    "answer": 1,
+    "explanation": {
+      "vi": "Cần đổi về các phần cùng kích thước trước.",
+      "en": "Convert to equal-sized parts first."
+    },
+    "errorTags": [
+      "same-whole-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Cùng đơn vị, quy đồng và phép tính phân số",
+      "en": "Same whole, common denominators and fraction operations"
+    }
+  },
+  {
+    "id": "fractions-q6",
+    "lesson": "fractions",
+    "grade": 6,
+    "skill": "fractions",
+    "difficulty": 2,
+    "type": "matching",
+    "prompt": {
+      "vi": "Ghép mỗi phân số với một phân số bằng nó.",
+      "en": "Match each fraction to an equivalent fraction."
+    },
+    "answer": [
+      "2/4",
+      "4/6",
+      "6/8"
+    ],
+    "explanation": {
+      "vi": "Nhân cả tử và mẫu với 2: 1/2=2/4; 2/3=4/6; 3/4=6/8.",
+      "en": "Multiply numerator and denominator by 2: 1/2=2/4; 2/3=4/6; 3/4=6/8."
+    },
+    "errorTags": [
+      "same-whole-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "items": [
+      {
+        "vi": "1/2",
+        "en": "1/2"
+      },
+      {
+        "vi": "2/3",
+        "en": "2/3"
+      },
+      {
+        "vi": "3/4",
+        "en": "3/4"
+      }
+    ],
+    "choices": [
+      "6/8",
+      "2/4",
+      "4/6"
+    ],
+    "reviewFocus": {
+      "vi": "Cùng đơn vị, quy đồng và phép tính phân số",
+      "en": "Same whole, common denominators and fraction operations"
+    }
+  },
+  {
+    "id": "fractions-q7",
+    "lesson": "fractions",
+    "grade": 6,
+    "skill": "fractions",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Dùng 2/5 rồi 1/4 tấm bìa. Phần còn lại?",
+      "en": "Use 2/5 then 1/4 of a card. Fraction remaining?"
+    },
+    "answer": 0.35,
+    "explanation": {
+      "vi": "1−8/20−5/20=7/20.",
+      "en": "1−8/20−5/20=7/20."
+    },
+    "errorTags": [
+      "same-whole-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "1-2/5-1/4",
+    "reviewFocus": {
+      "vi": "Cùng đơn vị, quy đồng và phép tính phân số",
+      "en": "Same whole, common denominators and fraction operations"
+    }
+  },
+  {
+    "id": "fractions-q8",
+    "lesson": "fractions",
+    "grade": 6,
+    "skill": "fractions",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "x + 2/3 = 5/6. Tìm x.",
+      "en": "x + 2/3 = 5/6. Find x."
+    },
+    "answer": 0.16666666666666666,
+    "explanation": {
+      "vi": "x=5/6−4/6=1/6.",
+      "en": "x=5/6−4/6=1/6."
+    },
+    "errorTags": [
+      "same-whole-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "5/6-2/3",
+    "reviewFocus": {
+      "vi": "Cùng đơn vị, quy đồng và phép tính phân số",
+      "en": "Same whole, common denominators and fraction operations"
+    }
+  },
+  {
+    "id": "symmetry-q1",
+    "lesson": "symmetry",
+    "grade": 6,
+    "skill": "symmetry",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "A(3;2) đối xứng qua Oy. Hoành độ ảnh?",
+      "en": "Reflect A(3,2) in the y-axis. Image x-coordinate?"
+    },
+    "answer": -3,
+    "explanation": {
+      "vi": "Qua Oy đổi dấu x, giữ y.",
+      "en": "Reflection in the y-axis reverses x and keeps y."
+    },
+    "errorTags": [
+      "reflection-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "-3",
+    "reviewFocus": {
+      "vi": "Khoảng cách đến trục và tâm đối xứng",
+      "en": "Distances to reflection axes and centres"
+    }
+  },
+  {
+    "id": "symmetry-q2",
+    "lesson": "symmetry",
+    "grade": 6,
+    "skill": "symmetry",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "B(2;−1) đối xứng tâm O. Tung độ ảnh?",
+      "en": "Reflect B(2,−1) about O. Image y-coordinate?"
+    },
+    "answer": 1,
+    "explanation": {
+      "vi": "Đổi dấu cả hai tọa độ: (−2;1).",
+      "en": "Reverse both coordinates: (−2,1)."
+    },
+    "errorTags": [
+      "reflection-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "-(-1)",
+    "reviewFocus": {
+      "vi": "Khoảng cách đến trục và tâm đối xứng",
+      "en": "Distances to reflection axes and centres"
+    }
+  },
+  {
+    "id": "symmetry-q3",
+    "lesson": "symmetry",
+    "grade": 6,
+    "skill": "symmetry",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Hình vuông có bao nhiêu trục đối xứng?",
+      "en": "How many reflection axes does a square have?"
+    },
+    "answer": 4,
+    "explanation": {
+      "vi": "Hai đường chéo và hai đường qua trung điểm cạnh đối.",
+      "en": "Two diagonals and two lines through opposite side midpoints."
+    },
+    "errorTags": [
+      "reflection-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2+2",
+    "reviewFocus": {
+      "vi": "Khoảng cách đến trục và tâm đối xứng",
+      "en": "Distances to reflection axes and centres"
+    }
+  },
+  {
+    "id": "symmetry-q4",
+    "lesson": "symmetry",
+    "grade": 6,
+    "skill": "symmetry",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Điểm cách trục 4 cm. Khoảng cách điểm–ảnh (cm)?",
+      "en": "A point is 4 cm from the axis. Distance to its image (cm)?"
+    },
+    "answer": 8,
+    "explanation": {
+      "vi": "Hai đoạn bằng nhau nên 4+4=8 cm.",
+      "en": "Equal distances give 4+4=8 cm."
+    },
+    "errorTags": [
+      "reflection-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "4+4",
+    "reviewFocus": {
+      "vi": "Khoảng cách đến trục và tâm đối xứng",
+      "en": "Distances to reflection axes and centres"
+    }
+  },
+  {
+    "id": "symmetry-q5",
+    "lesson": "symmetry",
+    "grade": 6,
+    "skill": "symmetry",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Hình nào luôn có tâm đối xứng?",
+      "en": "Which always has central symmetry?"
+    },
+    "options": [
+      {
+        "vi": "Tam giác bất kỳ",
+        "en": "Any triangle"
+      },
+      {
+        "vi": "Tam giác đều",
+        "en": "Equilateral triangle"
+      },
+      {
+        "vi": "Hình bình hành",
+        "en": "Parallelogram"
+      }
+    ],
+    "answer": 2,
+    "explanation": {
+      "vi": "Giao hai đường chéo hình bình hành là tâm đối xứng.",
+      "en": "The diagonal intersection is its centre of symmetry."
+    },
+    "errorTags": [
+      "reflection-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Khoảng cách đến trục và tâm đối xứng",
+      "en": "Distances to reflection axes and centres"
+    }
+  },
+  {
+    "id": "symmetry-q6",
+    "lesson": "symmetry",
+    "grade": 6,
+    "skill": "symmetry",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Đoạn AA′ qua trục đối xứng phải thế nào?",
+      "en": "How must AA′ relate to its reflection axis?"
+    },
+    "options": [
+      {
+        "vi": "Không có điều kiện",
+        "en": "No condition"
+      },
+      {
+        "vi": "Vuông góc và bị chia đôi",
+        "en": "Perpendicular and bisected"
+      },
+      {
+        "vi": "Song song",
+        "en": "Parallel"
+      }
+    ],
+    "answer": 1,
+    "explanation": {
+      "vi": "Trục là đường trung trực của AA′ khi A ngoài trục.",
+      "en": "The axis perpendicularly bisects AA′ when A is off the axis."
+    },
+    "errorTags": [
+      "reflection-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Khoảng cách đến trục và tâm đối xứng",
+      "en": "Distances to reflection axes and centres"
+    }
+  },
+  {
+    "id": "symmetry-q7",
+    "lesson": "symmetry",
+    "grade": 6,
+    "skill": "symmetry",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Ảnh của x=5 qua đường x=2 có hoành độ?",
+      "en": "Reflect x=5 across x=2. Image x-coordinate?"
+    },
+    "answer": -1,
+    "explanation": {
+      "vi": "Trục là trung điểm: x′=2×2−5=−1.",
+      "en": "The axis bisects: x′=2×2−5=−1."
+    },
+    "errorTags": [
+      "reflection-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2*2-5",
+    "reviewFocus": {
+      "vi": "Khoảng cách đến trục và tâm đối xứng",
+      "en": "Distances to reflection axes and centres"
+    }
+  },
+  {
+    "id": "symmetry-q8",
+    "lesson": "symmetry",
+    "grade": 6,
+    "skill": "symmetry",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "A(4;6), tâm I(1;2). Hoành độ ảnh đối xứng tâm?",
+      "en": "A(4,6), centre I(1,2). Image x-coordinate?"
+    },
+    "answer": -2,
+    "explanation": {
+      "vi": "I là trung điểm: x′=2×1−4=−2.",
+      "en": "I is the midpoint: x′=2×1−4=−2."
+    },
+    "errorTags": [
+      "reflection-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2*1-4",
+    "reviewFocus": {
+      "vi": "Khoảng cách đến trục và tâm đối xứng",
+      "en": "Distances to reflection axes and centres"
+    }
+  },
+  {
+    "id": "probability-q1",
+    "lesson": "probability",
+    "grade": 6,
+    "skill": "probability",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "12 lần ngửa / 20 lần tung. Tần suất?",
+      "en": "12 heads in 20 flips. Relative frequency?"
+    },
+    "answer": 0.6,
+    "explanation": {
+      "vi": "Chia số ngửa cho tổng lần thử: 12/20.",
+      "en": "Divide heads by trials: 12/20."
+    },
+    "errorTags": [
+      "event-trials"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "12/20",
+    "reviewFocus": {
+      "vi": "Số kết quả thuận lợi, tổng lần thử và tính ngẫu nhiên",
+      "en": "Favourable outcomes, trial counts and randomness"
+    }
+  },
+  {
+    "id": "probability-q2",
+    "lesson": "probability",
+    "grade": 6,
+    "skill": "probability",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Xúc xắc cân đối: xác suất ra số chẵn?",
+      "en": "Fair die: probability of an even result?"
+    },
+    "answer": 0.5,
+    "explanation": {
+      "vi": "Có 3 số chẵn trong 6 kết quả.",
+      "en": "Three even outcomes out of six."
+    },
+    "errorTags": [
+      "event-trials"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "3/6",
+    "reviewFocus": {
+      "vi": "Số kết quả thuận lợi, tổng lần thử và tính ngẫu nhiên",
+      "en": "Favourable outcomes, trial counts and randomness"
+    }
+  },
+  {
+    "id": "probability-q3",
+    "lesson": "probability",
+    "grade": 6,
+    "skill": "probability",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Xúc xắc: xác suất ra số lớn hơn 4?",
+      "en": "Fair die: probability of a result greater than 4?"
+    },
+    "answer": 0.3333333333333333,
+    "explanation": {
+      "vi": "Kết quả 5,6: 2/6=1/3.",
+      "en": "Outcomes 5,6 give 2/6=1/3."
+    },
+    "errorTags": [
+      "event-trials"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2/6",
+    "reviewFocus": {
+      "vi": "Số kết quả thuận lợi, tổng lần thử và tính ngẫu nhiên",
+      "en": "Favourable outcomes, trial counts and randomness"
+    }
+  },
+  {
+    "id": "probability-q4",
+    "lesson": "probability",
+    "grade": 6,
+    "skill": "probability",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "7 lần xảy ra trong 25 lần thử. Tần suất?",
+      "en": "7 occurrences in 25 trials. Relative frequency?"
+    },
+    "answer": 0.28,
+    "explanation": {
+      "vi": "7/25=0,28.",
+      "en": "7/25=0.28."
+    },
+    "errorTags": [
+      "event-trials"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "7/25",
+    "reviewFocus": {
+      "vi": "Số kết quả thuận lợi, tổng lần thử và tính ngẫu nhiên",
+      "en": "Favourable outcomes, trial counts and randomness"
+    }
+  },
+  {
+    "id": "probability-q5",
+    "lesson": "probability",
+    "grade": 6,
+    "skill": "probability",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Tung 10 lần có bắt buộc 5 lần ngửa?",
+      "en": "Must 10 flips give 5 heads?"
+    },
+    "options": [
+      {
+        "vi": "Có",
+        "en": "Yes"
+      },
+      {
+        "vi": "Chỉ khi tung nhanh",
+        "en": "Only if flipped quickly"
+      },
+      {
+        "vi": "Không",
+        "en": "No"
+      }
+    ],
+    "answer": 2,
+    "explanation": {
+      "vi": "Kết quả ngẫu nhiên có dao động.",
+      "en": "Random outcomes vary."
+    },
+    "errorTags": [
+      "event-trials"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Số kết quả thuận lợi, tổng lần thử và tính ngẫu nhiên",
+      "en": "Favourable outcomes, trial counts and randomness"
+    }
+  },
+  {
+    "id": "probability-q6",
+    "lesson": "probability",
+    "grade": 6,
+    "skill": "probability",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Chưa tung lần nào, tần suất là gì?",
+      "en": "Before any flip, what is the frequency?"
+    },
+    "options": [
+      {
+        "vi": "1/2",
+        "en": "1/2"
+      },
+      {
+        "vi": "Chưa xác định",
+        "en": "Undefined"
+      },
+      {
+        "vi": "0",
+        "en": "0"
+      }
+    ],
+    "answer": 1,
+    "explanation": {
+      "vi": "Mẫu là 0, không được chia.",
+      "en": "The denominator is zero, so division is undefined."
+    },
+    "errorTags": [
+      "event-trials"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Số kết quả thuận lợi, tổng lần thử và tính ngẫu nhiên",
+      "en": "Favourable outcomes, trial counts and randomness"
+    }
+  },
+  {
+    "id": "probability-q7",
+    "lesson": "probability",
+    "grade": 6,
+    "skill": "probability",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Ngửa 12/20 lần rồi thêm 8/30 lần. Tần suất chung?",
+      "en": "12 heads in 20 flips, then 8 in 30. Combined frequency?"
+    },
+    "answer": 0.4,
+    "explanation": {
+      "vi": "Cộng số ngửa và tổng lần: 20/50=0,4.",
+      "en": "Combine counts: 20/50=0.4."
+    },
+    "errorTags": [
+      "event-trials"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(12+8)/(20+30)",
+    "reviewFocus": {
+      "vi": "Số kết quả thuận lợi, tổng lần thử và tính ngẫu nhiên",
+      "en": "Favourable outcomes, trial counts and randomness"
+    }
+  },
+  {
+    "id": "probability-q8",
+    "lesson": "probability",
+    "grade": 6,
+    "skill": "probability",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Túi 3 bi đỏ, 2 xanh đồng khả năng. Xác suất đỏ?",
+      "en": "A bag has 3 red and 2 blue equally likely balls. P(red)?"
+    },
+    "answer": 0.6,
+    "explanation": {
+      "vi": "3 trên tổng 5: 3/5.",
+      "en": "3 out of 5: 3/5."
+    },
+    "errorTags": [
+      "event-trials"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "3/5",
+    "reviewFocus": {
+      "vi": "Số kết quả thuận lợi, tổng lần thử và tính ngẫu nhiên",
+      "en": "Favourable outcomes, trial counts and randomness"
+    }
+  },
+  {
+    "id": "proportion-q1",
+    "lesson": "proportion",
+    "grade": 7,
+    "skill": "proportion",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "x/6 = 2/3. Tìm x.",
+      "en": "x/6=2/3. Find x."
+    },
+    "answer": 4,
+    "explanation": {
+      "vi": "3x=12 nên x=4.",
+      "en": "3x=12, so x=4."
+    },
+    "errorTags": [
+      "proportional-ratio"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "6*2/3",
+    "reviewFocus": {
+      "vi": "Tỉ số tương ứng và chiều thay đổi",
+      "en": "Corresponding ratios and direction of change"
+    }
+  },
+  {
+    "id": "proportion-q2",
+    "lesson": "proportion",
+    "grade": 7,
+    "skill": "proportion",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Chia 120 theo 2:3. Phần nhỏ?",
+      "en": "Split 120 in ratio 2:3. Smaller share?"
+    },
+    "answer": 48,
+    "explanation": {
+      "vi": "120/(2+3)×2=48.",
+      "en": "120/(2+3)×2=48."
+    },
+    "errorTags": [
+      "proportional-ratio"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "120/(2+3)*2",
+    "reviewFocus": {
+      "vi": "Tỉ số tương ứng và chiều thay đổi",
+      "en": "Corresponding ratios and direction of change"
+    }
+  },
+  {
+    "id": "proportion-q3",
+    "lesson": "proportion",
+    "grade": 7,
+    "skill": "proportion",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "2/5 = 6/x. Tìm x.",
+      "en": "2/5=6/x. Find x."
+    },
+    "answer": 15,
+    "explanation": {
+      "vi": "2x=30 nên x=15.",
+      "en": "2x=30, so x=15."
+    },
+    "errorTags": [
+      "proportional-ratio"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "5*6/2",
+    "reviewFocus": {
+      "vi": "Tỉ số tương ứng và chiều thay đổi",
+      "en": "Corresponding ratios and direction of change"
+    }
+  },
+  {
+    "id": "proportion-q4",
+    "lesson": "proportion",
+    "grade": 7,
+    "skill": "proportion",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "3 kg giá 60 nghìn. 5 kg giá bao nhiêu nghìn?",
+      "en": "3 kg cost 60 thousand. Cost of 5 kg in thousands?"
+    },
+    "answer": 100,
+    "explanation": {
+      "vi": "Đơn giá 60/3=20, nhân 5 được 100.",
+      "en": "Unit price 60/3=20; times 5 gives 100."
+    },
+    "errorTags": [
+      "proportional-ratio"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "60/3*5",
+    "reviewFocus": {
+      "vi": "Tỉ số tương ứng và chiều thay đổi",
+      "en": "Corresponding ratios and direction of change"
+    }
+  },
+  {
+    "id": "proportion-q5",
+    "lesson": "proportion",
+    "grade": 7,
+    "skill": "proportion",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Từ 2/3=4/6, tích chéo nào đúng?",
+      "en": "For 2/3=4/6, which cross products agree?"
+    },
+    "options": [
+      {
+        "vi": "2×6=3×4",
+        "en": "2×6=3×4"
+      },
+      {
+        "vi": "2×4=3×6",
+        "en": "2×4=3×6"
+      },
+      {
+        "vi": "2+6=3+4",
+        "en": "2+6=3+4"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "vi": "Nhân tử vế này với mẫu vế kia.",
+      "en": "Multiply each numerator by the other denominator."
+    },
+    "errorTags": [
+      "proportional-ratio"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Tỉ số tương ứng và chiều thay đổi",
+      "en": "Corresponding ratios and direction of change"
+    }
+  },
+  {
+    "id": "proportion-q6",
+    "lesson": "proportion",
+    "grade": 7,
+    "skill": "proportion",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Tỉ lệ thức a/b cần điều kiện nào?",
+      "en": "What condition is needed for a/b?"
+    },
+    "options": [
+      {
+        "vi": "a≠0",
+        "en": "a≠0"
+      },
+      {
+        "vi": "a=b",
+        "en": "a=b"
+      },
+      {
+        "vi": "b≠0",
+        "en": "b≠0"
+      }
+    ],
+    "answer": 2,
+    "explanation": {
+      "vi": "Mẫu số phải khác 0; tử có thể bằng 0.",
+      "en": "The denominator must be nonzero; the numerator may be zero."
+    },
+    "errorTags": [
+      "proportional-ratio"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Tỉ số tương ứng và chiều thay đổi",
+      "en": "Corresponding ratios and direction of change"
+    }
+  },
+  {
+    "id": "proportion-q7",
+    "lesson": "proportion",
+    "grade": 7,
+    "skill": "proportion",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Chia 350 theo 5:2. Phần lớn?",
+      "en": "Split 350 in ratio 5:2. Larger share?"
+    },
+    "answer": 250,
+    "explanation": {
+      "vi": "350/7×5=250.",
+      "en": "350/7×5=250."
+    },
+    "errorTags": [
+      "proportional-ratio"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "350/7*5",
+    "reviewFocus": {
+      "vi": "Tỉ số tương ứng và chiều thay đổi",
+      "en": "Corresponding ratios and direction of change"
+    }
+  },
+  {
+    "id": "proportion-q8",
+    "lesson": "proportion",
+    "grade": 7,
+    "skill": "proportion",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "x:y=3:4, y=20. Tìm x.",
+      "en": "x:y=3:4 and y=20. Find x."
+    },
+    "answer": 15,
+    "explanation": {
+      "vi": "Một phần 20/4=5, x=3×5=15.",
+      "en": "One part is 20/4=5, so x=15."
+    },
+    "errorTags": [
+      "proportional-ratio"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "20/4*3",
+    "reviewFocus": {
+      "vi": "Tỉ số tương ứng và chiều thay đổi",
+      "en": "Corresponding ratios and direction of change"
+    }
+  },
+  {
+    "id": "triangles-q1",
+    "lesson": "triangles",
+    "grade": 7,
+    "skill": "triangles",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Hai góc tam giác là 50°,60°. Góc thứ ba?",
+      "en": "Two triangle angles are 50°,60°. Third angle?"
+    },
+    "answer": 70,
+    "explanation": {
+      "vi": "Tổng ba góc 180°: 180−50−60=70°.",
+      "en": "Angles sum to 180°: 180−50−60=70°."
+    },
+    "errorTags": [
+      "triangle-conditions"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "180-50-60",
+    "reviewFocus": {
+      "vi": "Điều kiện tam giác và sự tương ứng",
+      "en": "Triangle conditions and correspondence"
+    }
+  },
+  {
+    "id": "triangles-q2",
+    "lesson": "triangles",
+    "grade": 7,
+    "skill": "triangles",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Tam giác cân có góc đỉnh 40°. Mỗi góc đáy?",
+      "en": "Isosceles triangle, vertex angle 40°. Each base angle?"
+    },
+    "answer": 70,
+    "explanation": {
+      "vi": "Hai góc đáy bằng nhau: (180−40)/2=70.",
+      "en": "Equal base angles: (180−40)/2=70."
+    },
+    "errorTags": [
+      "triangle-conditions"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(180-40)/2",
+    "reviewFocus": {
+      "vi": "Điều kiện tam giác và sự tương ứng",
+      "en": "Triangle conditions and correspondence"
+    }
+  },
+  {
+    "id": "triangles-q3",
+    "lesson": "triangles",
+    "grade": 7,
+    "skill": "triangles",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "M là trung điểm BC=10 cm. BM (cm)?",
+      "en": "M bisects BC=10 cm. BM in cm?"
+    },
+    "answer": 5,
+    "explanation": {
+      "vi": "BM=BC/2=5 cm.",
+      "en": "BM=BC/2=5 cm."
+    },
+    "errorTags": [
+      "triangle-conditions"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "10/2",
+    "reviewFocus": {
+      "vi": "Điều kiện tam giác và sự tương ứng",
+      "en": "Triangle conditions and correspondence"
+    }
+  },
+  {
+    "id": "triangles-q4",
+    "lesson": "triangles",
+    "grade": 7,
+    "skill": "triangles",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "AB=AC=5, BC=6. Chu vi?",
+      "en": "AB=AC=5, BC=6. Perimeter?"
+    },
+    "answer": 16,
+    "explanation": {
+      "vi": "Cộng ba cạnh: 5+5+6=16.",
+      "en": "Sum the sides: 5+5+6=16."
+    },
+    "errorTags": [
+      "triangle-conditions"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "5+5+6",
+    "reviewFocus": {
+      "vi": "Điều kiện tam giác và sự tương ứng",
+      "en": "Triangle conditions and correspondence"
+    }
+  },
+  {
+    "id": "triangles-q5",
+    "lesson": "triangles",
+    "grade": 7,
+    "skill": "triangles",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Ba đoạn nào tạo được tam giác?",
+      "en": "Which lengths form a triangle?"
+    },
+    "options": [
+      {
+        "vi": "1,2,3",
+        "en": "1,2,3"
+      },
+      {
+        "vi": "3,4,5",
+        "en": "3,4,5"
+      },
+      {
+        "vi": "2,3,6",
+        "en": "2,3,6"
+      }
+    ],
+    "answer": 1,
+    "explanation": {
+      "vi": "3+4>5; hai bộ còn lại không thỏa bất đẳng thức nghiêm.",
+      "en": "3+4>5; the others fail the strict inequality."
+    },
+    "errorTags": [
+      "triangle-conditions"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Điều kiện tam giác và sự tương ứng",
+      "en": "Triangle conditions and correspondence"
+    }
+  },
+  {
+    "id": "triangles-q6",
+    "lesson": "triangles",
+    "grade": 7,
+    "skill": "triangles",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "AB=AC, BM=CM, AM chung. Dùng tiêu chuẩn nào?",
+      "en": "AB=AC, BM=CM, AM shared. Which criterion?"
+    },
+    "options": [
+      {
+        "vi": "c.c.c / SSS",
+        "en": "c.c.c / SSS"
+      },
+      {
+        "vi": "g.g / AA",
+        "en": "g.g / AA"
+      },
+      {
+        "vi": "Chỉ nhìn hình",
+        "en": "Appearance alone"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "vi": "Có ba cặp cạnh tương ứng bằng nhau.",
+      "en": "There are three equal corresponding side pairs."
+    },
+    "errorTags": [
+      "triangle-conditions"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Điều kiện tam giác và sự tương ứng",
+      "en": "Triangle conditions and correspondence"
+    }
+  },
+  {
+    "id": "triangles-q7",
+    "lesson": "triangles",
+    "grade": 7,
+    "skill": "triangles",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Cạnh 3,5,x với x nguyên. Giá trị x lớn nhất?",
+      "en": "Sides 3,5,x with integer x. Largest possible x?"
+    },
+    "answer": 7,
+    "explanation": {
+      "vi": "|5−3|<x<5+3; x<8 nên lớn nhất 7.",
+      "en": "2<x<8, so the largest integer is 7."
+    },
+    "errorTags": [
+      "triangle-conditions"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "3+5-1",
+    "reviewFocus": {
+      "vi": "Điều kiện tam giác và sự tương ứng",
+      "en": "Triangle conditions and correspondence"
+    }
+  },
+  {
+    "id": "triangles-q8",
+    "lesson": "triangles",
+    "grade": 7,
+    "skill": "triangles",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Tam giác cân góc đáy 65°. Góc đỉnh?",
+      "en": "Isosceles triangle, base angle 65°. Vertex angle?"
+    },
+    "answer": 50,
+    "explanation": {
+      "vi": "180−2×65=50°.",
+      "en": "180−2×65=50°."
+    },
+    "errorTags": [
+      "triangle-conditions"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "180-2*65",
+    "reviewFocus": {
+      "vi": "Điều kiện tam giác và sự tương ứng",
+      "en": "Triangle conditions and correspondence"
+    }
+  },
+  {
+    "id": "solids-q1",
+    "lesson": "solids",
+    "grade": 7,
+    "skill": "solids",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Hộp 4×3×2. Thể tích?",
+      "en": "Cuboid 4×3×2. Volume?"
+    },
+    "answer": 24,
+    "explanation": {
+      "vi": "V=4×3×2=24 đơn vị khối.",
+      "en": "V=4×3×2=24 cubic units."
+    },
+    "errorTags": [
+      "solid-formula-units"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "4*3*2",
+    "reviewFocus": {
+      "vi": "Diện tích, thể tích và đơn vị",
+      "en": "Area, volume and units"
+    }
+  },
+  {
+    "id": "solids-q2",
+    "lesson": "solids",
+    "grade": 7,
+    "skill": "solids",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Hộp 4×3×2. Diện tích toàn phần?",
+      "en": "Cuboid 4×3×2. Surface area?"
+    },
+    "answer": 52,
+    "explanation": {
+      "vi": "S=2(12+6+8)=52.",
+      "en": "S=2(12+6+8)=52."
+    },
+    "errorTags": [
+      "solid-formula-units"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2*(4*3+3*2+4*2)",
+    "reviewFocus": {
+      "vi": "Diện tích, thể tích và đơn vị",
+      "en": "Area, volume and units"
+    }
+  },
+  {
+    "id": "solids-q3",
+    "lesson": "solids",
+    "grade": 7,
+    "skill": "solids",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Lập phương cạnh 3. Diện tích toàn phần?",
+      "en": "Cube of side 3. Surface area?"
+    },
+    "answer": 54,
+    "explanation": {
+      "vi": "S=6×3²=54.",
+      "en": "S=6×3²=54."
+    },
+    "errorTags": [
+      "solid-formula-units"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "6*3**2",
+    "reviewFocus": {
+      "vi": "Diện tích, thể tích và đơn vị",
+      "en": "Area, volume and units"
+    }
+  },
+  {
+    "id": "solids-q4",
+    "lesson": "solids",
+    "grade": 7,
+    "skill": "solids",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Hộp V=60, đáy 5×4. Chiều cao?",
+      "en": "Volume 60, base 5×4. Height?"
+    },
+    "answer": 3,
+    "explanation": {
+      "vi": "h=60/(5×4)=3.",
+      "en": "h=60/(5×4)=3."
+    },
+    "errorTags": [
+      "solid-formula-units"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "60/(5*4)",
+    "reviewFocus": {
+      "vi": "Diện tích, thể tích và đơn vị",
+      "en": "Area, volume and units"
+    }
+  },
+  {
+    "id": "solids-q5",
+    "lesson": "solids",
+    "grade": 7,
+    "skill": "solids",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Đơn vị thể tích là gì?",
+      "en": "Which is a volume unit?"
+    },
+    "options": [
+      {
+        "vi": "cm",
+        "en": "cm"
+      },
+      {
+        "vi": "cm³",
+        "en": "cm³"
+      },
+      {
+        "vi": "cm²",
+        "en": "cm²"
+      }
+    ],
+    "answer": 1,
+    "explanation": {
+      "vi": "Thể tích đo bằng đơn vị khối.",
+      "en": "Volume uses cubic units."
+    },
+    "errorTags": [
+      "solid-formula-units"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Diện tích, thể tích và đơn vị",
+      "en": "Area, volume and units"
+    }
+  },
+  {
+    "id": "solids-q6",
+    "lesson": "solids",
+    "grade": 7,
+    "skill": "solids",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Hình cầu có hình trải phẳng chính xác không?",
+      "en": "Does a sphere have an exact flat net?"
+    },
+    "options": [
+      {
+        "vi": "Không",
+        "en": "No"
+      },
+      {
+        "vi": "Có, hình chữ nhật",
+        "en": "Yes, a rectangle"
+      },
+      {
+        "vi": "Có, hình tròn",
+        "en": "Yes, a circle"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "vi": "Mặt cầu cong không trải phẳng giữ nguyên độ dài.",
+      "en": "A spherical surface cannot be flattened preserving lengths."
+    },
+    "errorTags": [
+      "solid-formula-units"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Diện tích, thể tích và đơn vị",
+      "en": "Area, volume and units"
+    }
+  },
+  {
+    "id": "solids-q7",
+    "lesson": "solids",
+    "grade": 7,
+    "skill": "solids",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Hộp không nắp 4×3×2, đáy 4×3. Diện tích bìa?",
+      "en": "Open-top 4×3×2 box, base 4×3. Card area?"
+    },
+    "answer": 40,
+    "explanation": {
+      "vi": "Hộp kín 52, bỏ nắp 12, còn 40.",
+      "en": "Closed area 52 minus lid 12 gives 40."
+    },
+    "errorTags": [
+      "solid-formula-units"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2*(12+6+8)-12",
+    "reviewFocus": {
+      "vi": "Diện tích, thể tích và đơn vị",
+      "en": "Area, volume and units"
+    }
+  },
+  {
+    "id": "solids-q8",
+    "lesson": "solids",
+    "grade": 7,
+    "skill": "solids",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Gấp đôi mọi cạnh. Thể tích tăng mấy lần?",
+      "en": "Double all edges. Volume scale factor?"
+    },
+    "answer": 8,
+    "explanation": {
+      "vi": "2×2×2=8, không phải 2.",
+      "en": "2×2×2=8, not 2."
+    },
+    "errorTags": [
+      "solid-formula-units"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2**3",
+    "reviewFocus": {
+      "vi": "Diện tích, thể tích và đơn vị",
+      "en": "Area, volume and units"
+    }
+  },
+  {
+    "id": "data-q1",
+    "lesson": "data",
+    "grade": 7,
+    "skill": "data",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Trung bình của 4,6,8?",
+      "en": "Mean of 4,6,8?"
+    },
+    "answer": 6,
+    "explanation": {
+      "vi": "(4+6+8)/3=6.",
+      "en": "Mean=(4+6+8)/3=6."
+    },
+    "errorTags": [
+      "data-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(4+6+8)/3",
+    "reviewFocus": {
+      "vi": "Tổng dữ liệu, tỷ lệ và chọn biểu đồ",
+      "en": "Totals, proportions and chart choice"
+    }
+  },
+  {
+    "id": "data-q2",
+    "lesson": "data",
+    "grade": 7,
+    "skill": "data",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "12 trên 30 chiếm bao nhiêu %?",
+      "en": "12 out of 30 is what percentage?"
+    },
+    "answer": 40,
+    "explanation": {
+      "vi": "12/30×100=40%.",
+      "en": "12/30×100=40%."
+    },
+    "errorTags": [
+      "data-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "12/30*100",
+    "reviewFocus": {
+      "vi": "Tổng dữ liệu, tỷ lệ và chọn biểu đồ",
+      "en": "Totals, proportions and chart choice"
+    }
+  },
+  {
+    "id": "data-q3",
+    "lesson": "data",
+    "grade": 7,
+    "skill": "data",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "40% ứng với góc quạt bao nhiêu độ?",
+      "en": "Sector angle for 40%, in degrees?"
+    },
+    "answer": 144,
+    "explanation": {
+      "vi": "0,4×360=144°.",
+      "en": "0.4×360=144°."
+    },
+    "errorTags": [
+      "data-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "0.4*360",
+    "reviewFocus": {
+      "vi": "Tổng dữ liệu, tỷ lệ và chọn biểu đồ",
+      "en": "Totals, proportions and chart choice"
+    }
+  },
+  {
+    "id": "data-q4",
+    "lesson": "data",
+    "grade": 7,
+    "skill": "data",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Số liệu 3,5,4,8. Tổng?",
+      "en": "Data 3,5,4,8. Total?"
+    },
+    "answer": 20,
+    "explanation": {
+      "vi": "3+5+4+8=20.",
+      "en": "3+5+4+8=20."
+    },
+    "errorTags": [
+      "data-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "3+5+4+8",
+    "reviewFocus": {
+      "vi": "Tổng dữ liệu, tỷ lệ và chọn biểu đồ",
+      "en": "Totals, proportions and chart choice"
+    }
+  },
+  {
+    "id": "data-q5",
+    "lesson": "data",
+    "grade": 7,
+    "skill": "data",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Theo dõi nhiệt độ theo giờ nên dùng biểu đồ nào?",
+      "en": "Which chart suits temperature over time?"
+    },
+    "options": [
+      {
+        "vi": "Đoạn thẳng",
+        "en": "Line chart"
+      },
+      {
+        "vi": "Quạt thể hiện phần tổng",
+        "en": "Pie chart"
+      },
+      {
+        "vi": "Không thể vẽ",
+        "en": "Impossible to chart"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "vi": "Thứ tự thời gian có ý nghĩa nên nối các điểm phù hợp.",
+      "en": "Time order makes connecting points meaningful."
+    },
+    "errorTags": [
+      "data-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Tổng dữ liệu, tỷ lệ và chọn biểu đồ",
+      "en": "Totals, proportions and chart choice"
+    }
+  },
+  {
+    "id": "data-q6",
+    "lesson": "data",
+    "grade": 7,
+    "skill": "data",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Biểu đồ quạt có tổng dữ liệu 0 thì sao?",
+      "en": "What if a pie chart total is zero?"
+    },
+    "options": [
+      {
+        "vi": "Mỗi phần 100%",
+        "en": "Each is 100%"
+      },
+      {
+        "vi": "Tổng 360%",
+        "en": "Total is 360%"
+      },
+      {
+        "vi": "Không xác định được tỉ phần",
+        "en": "Proportions are undefined"
+      }
+    ],
+    "answer": 2,
+    "explanation": {
+      "vi": "Không thể chia cho tổng bằng 0.",
+      "en": "Cannot divide by a zero total."
+    },
+    "errorTags": [
+      "data-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Tổng dữ liệu, tỷ lệ và chọn biểu đồ",
+      "en": "Totals, proportions and chart choice"
+    }
+  },
+  {
+    "id": "data-q7",
+    "lesson": "data",
+    "grade": 7,
+    "skill": "data",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Ba số có trung bình 7; hai số là 4,8. Số còn lại?",
+      "en": "Three values average 7; two are 4,8. Missing value?"
+    },
+    "answer": 9,
+    "explanation": {
+      "vi": "Tổng 3×7=21; còn 21−4−8=9.",
+      "en": "Total 21; missing value 21−4−8=9."
+    },
+    "errorTags": [
+      "data-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "3*7-4-8",
+    "reviewFocus": {
+      "vi": "Tổng dữ liệu, tỷ lệ và chọn biểu đồ",
+      "en": "Totals, proportions and chart choice"
+    }
+  },
+  {
+    "id": "data-q8",
+    "lesson": "data",
+    "grade": 7,
+    "skill": "data",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Tần số 2,3,5. Nhóm cuối chiếm bao nhiêu %?",
+      "en": "Frequencies 2,3,5. Percentage of the last group?"
+    },
+    "answer": 50,
+    "explanation": {
+      "vi": "5/(2+3+5)×100=50.",
+      "en": "5/(2+3+5)×100=50."
+    },
+    "errorTags": [
+      "data-denominator"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "5/(2+3+5)*100",
+    "reviewFocus": {
+      "vi": "Tổng dữ liệu, tỷ lệ và chọn biểu đồ",
+      "en": "Totals, proportions and chart choice"
+    }
+  },
+  {
+    "id": "identity-q1",
+    "lesson": "identity",
+    "grade": 8,
+    "skill": "identity",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "a=4,b=2. (a+b)² = ?",
+      "en": "a=4,b=2. (a+b)² = ?"
+    },
+    "answer": 36,
+    "explanation": {
+      "vi": "(4+2)²=36, không phải 16+4.",
+      "en": "(4+2)²=36, not 16+4."
+    },
+    "errorTags": [
+      "identity-cross-term"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(4+2)**2",
+    "reviewFocus": {
+      "vi": "Hạng tử 2ab và dấu khi khai triển",
+      "en": "The 2ab term and expansion signs"
+    }
+  },
+  {
+    "id": "identity-q2",
+    "lesson": "identity",
+    "grade": 8,
+    "skill": "identity",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Hệ số của x trong (x+3)²?",
+      "en": "Coefficient of x in (x+3)²?"
+    },
+    "answer": 6,
+    "explanation": {
+      "vi": "2×x×3=6x.",
+      "en": "2×x×3=6x."
+    },
+    "errorTags": [
+      "identity-cross-term"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2*3",
+    "reviewFocus": {
+      "vi": "Hạng tử 2ab và dấu khi khai triển",
+      "en": "The 2ab term and expansion signs"
+    }
+  },
+  {
+    "id": "identity-q3",
+    "lesson": "identity",
+    "grade": 8,
+    "skill": "identity",
+    "difficulty": 2,
+    "type": "expression",
+    "prompt": {
+      "vi": "Khai triển (2x−1)². Nhập biểu thức theo x (dùng ^2).",
+      "en": "Expand (2x−1)². Enter an expression in x (use ^2)."
+    },
+    "answer": [
+      1,
+      -4,
+      4
+    ],
+    "explanation": {
+      "vi": "Bình phương 2x, cộng hai tích 2x·(−1), rồi cộng (−1)²: 4x²−4x+1.",
+      "en": "Square 2x, add two products 2x·(−1), then add (−1)²: 4x²−4x+1."
+    },
+    "errorTags": [
+      "identity-cross-term"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 0.01,
+    "calc": null,
+    "answerText": "4x² − 4x + 1",
+    "reviewFocus": {
+      "vi": "Hạng tử 2ab và dấu khi khai triển",
+      "en": "The 2ab term and expansion signs"
+    }
+  },
+  {
+    "id": "identity-q4",
+    "lesson": "identity",
+    "grade": 8,
+    "skill": "identity",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Số hạng tự do của (x−4)²?",
+      "en": "Constant term of (x−4)²?"
+    },
+    "answer": 16,
+    "explanation": {
+      "vi": "(−4)²=16, không phải −16.",
+      "en": "(−4)²=16, not −16."
+    },
+    "errorTags": [
+      "identity-cross-term"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(-4)**2",
+    "reviewFocus": {
+      "vi": "Hạng tử 2ab và dấu khi khai triển",
+      "en": "The 2ab term and expansion signs"
+    }
+  },
+  {
+    "id": "identity-q5",
+    "lesson": "identity",
+    "grade": 8,
+    "skill": "identity",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Khai triển đúng (x−4)²?",
+      "en": "Correct expansion of (x−4)²?"
+    },
+    "options": [
+      {
+        "vi": "x²+16",
+        "en": "x²+16"
+      },
+      {
+        "vi": "x²−16",
+        "en": "x²−16"
+      },
+      {
+        "vi": "x²+8x+16",
+        "en": "x²+8x+16"
+      },
+      {
+        "vi": "x²−8x+16",
+        "en": "x²−8x+16"
+      }
+    ],
+    "answer": 3,
+    "explanation": {
+      "vi": "Số hạng giữa −8x và bình phương −4 là +16.",
+      "en": "The middle term is −8x and (−4)²=+16."
+    },
+    "errorTags": [
+      "identity-cross-term"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Hạng tử 2ab và dấu khi khai triển",
+      "en": "The 2ab term and expansion signs"
+    }
+  },
+  {
+    "id": "identity-q6",
+    "lesson": "identity",
+    "grade": 8,
+    "skill": "identity",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Mô hình diện tích dương chứng tỏ đẳng thức chỉ đúng khi a,b>0?",
+      "en": "Does the positive-area model limit the identity to a,b>0?"
+    },
+    "options": [
+      {
+        "vi": "Chỉ đúng số nguyên",
+        "en": "Only for integers"
+      },
+      {
+        "vi": "Không, khai triển đại số đúng với mọi số thực",
+        "en": "No, algebra proves it for all real numbers"
+      },
+      {
+        "vi": "Có",
+        "en": "Yes"
+      }
+    ],
+    "answer": 1,
+    "explanation": {
+      "vi": "Phân phối đại số không yêu cầu a,b dương.",
+      "en": "Algebraic distribution does not require positive a,b."
+    },
+    "errorTags": [
+      "identity-cross-term"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Hạng tử 2ab và dấu khi khai triển",
+      "en": "The 2ab term and expansion signs"
+    }
+  },
+  {
+    "id": "identity-q7",
+    "lesson": "identity",
+    "grade": 8,
+    "skill": "identity",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Sân cạnh 5 tăng mỗi chiều 2. Diện tích tăng?",
+      "en": "Square side 5 increases by 2. Extra area?"
+    },
+    "answer": 24,
+    "explanation": {
+      "vi": "7²−5²=49−25=24.",
+      "en": "7²−5²=49−25=24."
+    },
+    "errorTags": [
+      "identity-cross-term"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(5+2)**2-5**2",
+    "reviewFocus": {
+      "vi": "Hạng tử 2ab và dấu khi khai triển",
+      "en": "The 2ab term and expansion signs"
+    }
+  },
+  {
+    "id": "identity-q8",
+    "lesson": "identity",
+    "grade": 8,
+    "skill": "identity",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Hệ số của x trong (3x+2)²?",
+      "en": "Coefficient of x in (3x+2)²?"
+    },
+    "answer": 12,
+    "explanation": {
+      "vi": "2×3x×2=12x.",
+      "en": "2×3x×2=12x."
+    },
+    "errorTags": [
+      "identity-cross-term"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2*3*2",
+    "reviewFocus": {
+      "vi": "Hạng tử 2ab và dấu khi khai triển",
+      "en": "The 2ab term and expansion signs"
+    }
+  },
+  {
+    "id": "equation-q1",
+    "lesson": "equation",
+    "grade": 8,
+    "skill": "equation",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "3x+2=14. x=?",
+      "en": "3x+2=14. x=?"
+    },
+    "answer": 4,
+    "explanation": {
+      "vi": "3x=12 nên x=4.",
+      "en": "3x=12, so x=4."
+    },
+    "errorTags": [
+      "equivalent-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(14-2)/3",
+    "reviewFocus": {
+      "vi": "Phép biến đổi tương đương ở hai vế",
+      "en": "Equivalent operations on both sides"
+    }
+  },
+  {
+    "id": "equation-q2",
+    "lesson": "equation",
+    "grade": 8,
+    "skill": "equation",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "2(x−3)=10. x=?",
+      "en": "2(x−3)=10. x=?"
+    },
+    "answer": 8,
+    "explanation": {
+      "vi": "x−3=5 nên x=8.",
+      "en": "x−3=5, so x=8."
+    },
+    "errorTags": [
+      "equivalent-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "10/2+3",
+    "reviewFocus": {
+      "vi": "Phép biến đổi tương đương ở hai vế",
+      "en": "Equivalent operations on both sides"
+    }
+  },
+  {
+    "id": "equation-q3",
+    "lesson": "equation",
+    "grade": 8,
+    "skill": "equation",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "−2x+5=11. x=?",
+      "en": "−2x+5=11. x=?"
+    },
+    "answer": -3,
+    "explanation": {
+      "vi": "−2x=6 nên x=−3.",
+      "en": "−2x=6, so x=−3."
+    },
+    "errorTags": [
+      "equivalent-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(11-5)/(-2)",
+    "reviewFocus": {
+      "vi": "Phép biến đổi tương đương ở hai vế",
+      "en": "Equivalent operations on both sides"
+    }
+  },
+  {
+    "id": "equation-q4",
+    "lesson": "equation",
+    "grade": 8,
+    "skill": "equation",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "20+8t=60. t=?",
+      "en": "20+8t=60. t=?"
+    },
+    "answer": 5,
+    "explanation": {
+      "vi": "8t=40 nên t=5.",
+      "en": "8t=40, so t=5."
+    },
+    "errorTags": [
+      "equivalent-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(60-20)/8",
+    "reviewFocus": {
+      "vi": "Phép biến đổi tương đương ở hai vế",
+      "en": "Equivalent operations on both sides"
+    }
+  },
+  {
+    "id": "equation-q5",
+    "lesson": "equation",
+    "grade": 8,
+    "skill": "equation",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "0x+3=5 có bao nhiêu nghiệm?",
+      "en": "How many solutions does 0x+3=5 have?"
+    },
+    "options": [
+      {
+        "vi": "Một nghiệm",
+        "en": "One"
+      },
+      {
+        "vi": "Vô số",
+        "en": "Infinitely many"
+      },
+      {
+        "vi": "Vô nghiệm",
+        "en": "None"
+      }
+    ],
+    "answer": 2,
+    "explanation": {
+      "vi": "Vế trái luôn 3, không thể bằng 5.",
+      "en": "The left side is always 3, never 5."
+    },
+    "errorTags": [
+      "equivalent-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Phép biến đổi tương đương ở hai vế",
+      "en": "Equivalent operations on both sides"
+    }
+  },
+  {
+    "id": "equation-q6",
+    "lesson": "equation",
+    "grade": 8,
+    "skill": "equation",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Phép nào luôn giữ tập nghiệm?",
+      "en": "Which always preserves the solution set?"
+    },
+    "options": [
+      {
+        "vi": "Chỉ nhân vế trái với 2",
+        "en": "Multiply only the left side by 2"
+      },
+      {
+        "vi": "Trừ 2 ở cả hai vế",
+        "en": "Subtract 2 from both sides"
+      },
+      {
+        "vi": "Chia cả hai vế cho x",
+        "en": "Divide both sides by x"
+      }
+    ],
+    "answer": 1,
+    "explanation": {
+      "vi": "Trừ cùng số hợp lệ; chia x có thể chia cho 0 hoặc mất nghiệm.",
+      "en": "Subtracting the same number is valid; division by x may lose zero solutions."
+    },
+    "errorTags": [
+      "equivalent-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Phép biến đổi tương đương ở hai vế",
+      "en": "Equivalent operations on both sides"
+    }
+  },
+  {
+    "id": "equation-q7",
+    "lesson": "equation",
+    "grade": 8,
+    "skill": "equation",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "3(x−2)=2x+5. x=?",
+      "en": "3(x−2)=2x+5. x=?"
+    },
+    "answer": 11,
+    "explanation": {
+      "vi": "3x−6=2x+5; trừ 2x, cộng 6 được x=11.",
+      "en": "3x−6=2x+5; subtract 2x and add 6 to get 11."
+    },
+    "errorTags": [
+      "equivalent-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "5+6",
+    "reviewFocus": {
+      "vi": "Phép biến đổi tương đương ở hai vế",
+      "en": "Equivalent operations on both sides"
+    }
+  },
+  {
+    "id": "equation-q8",
+    "lesson": "equation",
+    "grade": 8,
+    "skill": "equation",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "(x+1)/3=5. x=?",
+      "en": "(x+1)/3=5. x=?"
+    },
+    "answer": 14,
+    "explanation": {
+      "vi": "x+1=15 nên x=14.",
+      "en": "x+1=15, so x=14."
+    },
+    "errorTags": [
+      "equivalent-operations"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "5*3-1",
+    "reviewFocus": {
+      "vi": "Phép biến đổi tương đương ở hai vế",
+      "en": "Equivalent operations on both sides"
+    }
+  },
+  {
+    "id": "pythagoras-q1",
+    "lesson": "pythagoras",
+    "grade": 8,
+    "skill": "pythagoras",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Hai cạnh góc vuông 6,8. Cạnh huyền?",
+      "en": "Right-triangle legs 6,8. Hypotenuse?"
+    },
+    "answer": 10,
+    "explanation": {
+      "vi": "√(36+64)=10.",
+      "en": "√(36+64)=10."
+    },
+    "errorTags": [
+      "hypotenuse-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(6**2+8**2)**0.5",
+    "reviewFocus": {
+      "vi": "Cạnh huyền và điều kiện tam giác vuông",
+      "en": "The hypotenuse and right-angle condition"
+    }
+  },
+  {
+    "id": "pythagoras-q2",
+    "lesson": "pythagoras",
+    "grade": 8,
+    "skill": "pythagoras",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Cạnh huyền 13, một cạnh 5. Cạnh còn lại?",
+      "en": "Hypotenuse 13, one leg 5. Other leg?"
+    },
+    "answer": 12,
+    "explanation": {
+      "vi": "√(169−25)=12.",
+      "en": "√(169−25)=12."
+    },
+    "errorTags": [
+      "hypotenuse-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(13**2-5**2)**0.5",
+    "reviewFocus": {
+      "vi": "Cạnh huyền và điều kiện tam giác vuông",
+      "en": "The hypotenuse and right-angle condition"
+    }
+  },
+  {
+    "id": "pythagoras-q3",
+    "lesson": "pythagoras",
+    "grade": 8,
+    "skill": "pythagoras",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Hai cạnh góc vuông 3,4. Bình phương cạnh huyền?",
+      "en": "Legs 3,4. Hypotenuse squared?"
+    },
+    "answer": 25,
+    "explanation": {
+      "vi": "c²=9+16=25; đề hỏi bình phương.",
+      "en": "c²=9+16=25; the question asks for the square."
+    },
+    "errorTags": [
+      "hypotenuse-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "3**2+4**2",
+    "reviewFocus": {
+      "vi": "Cạnh huyền và điều kiện tam giác vuông",
+      "en": "The hypotenuse and right-angle condition"
+    }
+  },
+  {
+    "id": "pythagoras-q4",
+    "lesson": "pythagoras",
+    "grade": 8,
+    "skill": "pythagoras",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Chữ nhật 12×5. Đường chéo?",
+      "en": "Rectangle 12×5. Diagonal?"
+    },
+    "answer": 13,
+    "explanation": {
+      "vi": "√(144+25)=13.",
+      "en": "√(144+25)=13."
+    },
+    "errorTags": [
+      "hypotenuse-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(12**2+5**2)**0.5",
+    "reviewFocus": {
+      "vi": "Cạnh huyền và điều kiện tam giác vuông",
+      "en": "The hypotenuse and right-angle condition"
+    }
+  },
+  {
+    "id": "pythagoras-q5",
+    "lesson": "pythagoras",
+    "grade": 8,
+    "skill": "pythagoras",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Cạnh huyền nằm ở đâu?",
+      "en": "Where is the hypotenuse?"
+    },
+    "options": [
+      {
+        "vi": "Đối diện góc vuông",
+        "en": "Opposite the right angle"
+      },
+      {
+        "vi": "Bất kỳ cạnh đứng",
+        "en": "Any vertical side"
+      },
+      {
+        "vi": "Cạnh ngắn nhất",
+        "en": "Shortest side"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "vi": "Vị trí hình vẽ không quyết định cạnh huyền.",
+      "en": "Drawing orientation does not determine the hypotenuse."
+    },
+    "errorTags": [
+      "hypotenuse-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Cạnh huyền và điều kiện tam giác vuông",
+      "en": "The hypotenuse and right-angle condition"
+    }
+  },
+  {
+    "id": "pythagoras-q6",
+    "lesson": "pythagoras",
+    "grade": 8,
+    "skill": "pythagoras",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Bộ 5,12,13 có tạo tam giác vuông?",
+      "en": "Do 5,12,13 form a right triangle?"
+    },
+    "options": [
+      {
+        "vi": "Không",
+        "en": "No"
+      },
+      {
+        "vi": "Chỉ nhìn hình mới biết",
+        "en": "Only a picture tells us"
+      },
+      {
+        "vi": "Có, 5²+12²=13²",
+        "en": "Yes, 5²+12²=13²"
+      }
+    ],
+    "answer": 2,
+    "explanation": {
+      "vi": "Cạnh lớn nhất 13 và 25+144=169.",
+      "en": "13 is longest and 25+144=169."
+    },
+    "errorTags": [
+      "hypotenuse-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Cạnh huyền và điều kiện tam giác vuông",
+      "en": "The hypotenuse and right-angle condition"
+    }
+  },
+  {
+    "id": "pythagoras-q7",
+    "lesson": "pythagoras",
+    "grade": 8,
+    "skill": "pythagoras",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Thang 10 m, chân cách tường 6 m. Độ cao?",
+      "en": "10 m ladder, base 6 m from wall. Height?"
+    },
+    "answer": 8,
+    "explanation": {
+      "vi": "√(100−36)=8 m.",
+      "en": "√(100−36)=8 m."
+    },
+    "errorTags": [
+      "hypotenuse-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(10**2-6**2)**0.5",
+    "reviewFocus": {
+      "vi": "Cạnh huyền và điều kiện tam giác vuông",
+      "en": "The hypotenuse and right-angle condition"
+    }
+  },
+  {
+    "id": "pythagoras-q8",
+    "lesson": "pythagoras",
+    "grade": 8,
+    "skill": "pythagoras",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Cạnh góc vuông 9,12. Cạnh huyền?",
+      "en": "Legs 9,12. Hypotenuse?"
+    },
+    "answer": 15,
+    "explanation": {
+      "vi": "√(81+144)=15.",
+      "en": "√(81+144)=15."
+    },
+    "errorTags": [
+      "hypotenuse-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(9**2+12**2)**0.5",
+    "reviewFocus": {
+      "vi": "Cạnh huyền và điều kiện tam giác vuông",
+      "en": "The hypotenuse and right-angle condition"
+    }
+  },
+  {
+    "id": "linear-q1",
+    "lesson": "linear",
+    "grade": 8,
+    "skill": "linear",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "y=2x+1, x=3. y=?",
+      "en": "y=2x+1, x=3. y=?"
+    },
+    "answer": 7,
+    "explanation": {
+      "vi": "2×3+1=7.",
+      "en": "2×3+1=7."
+    },
+    "errorTags": [
+      "slope-intercept"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2*3+1",
+    "reviewFocus": {
+      "vi": "Hệ số góc, tung độ gốc và tọa độ",
+      "en": "Slope, intercept and coordinates"
+    }
+  },
+  {
+    "id": "linear-q2",
+    "lesson": "linear",
+    "grade": 8,
+    "skill": "linear",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "y=−3x+4. Tung độ khi x=0?",
+      "en": "y=−3x+4. y at x=0?"
+    },
+    "answer": 4,
+    "explanation": {
+      "vi": "Khi x=0, y=b=4.",
+      "en": "At x=0, y=b=4."
+    },
+    "errorTags": [
+      "slope-intercept"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "-3*0+4",
+    "reviewFocus": {
+      "vi": "Hệ số góc, tung độ gốc và tọa độ",
+      "en": "Slope, intercept and coordinates"
+    }
+  },
+  {
+    "id": "linear-q3",
+    "lesson": "linear",
+    "grade": 8,
+    "skill": "linear",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Đường qua (0;2),(2;6). Hệ số góc?",
+      "en": "Line through (0,2),(2,6). Slope?"
+    },
+    "answer": 2,
+    "explanation": {
+      "vi": "a=(6−2)/(2−0)=2.",
+      "en": "a=(6−2)/(2−0)=2."
+    },
+    "errorTags": [
+      "slope-intercept"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(6-2)/(2-0)",
+    "reviewFocus": {
+      "vi": "Hệ số góc, tung độ gốc và tọa độ",
+      "en": "Slope, intercept and coordinates"
+    }
+  },
+  {
+    "id": "linear-q4",
+    "lesson": "linear",
+    "grade": 8,
+    "skill": "linear",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "y=10x+20, x=5. y=?",
+      "en": "y=10x+20, x=5. y=?"
+    },
+    "answer": 70,
+    "explanation": {
+      "vi": "10×5+20=70.",
+      "en": "10×5+20=70."
+    },
+    "errorTags": [
+      "slope-intercept"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "10*5+20",
+    "reviewFocus": {
+      "vi": "Hệ số góc, tung độ gốc và tọa độ",
+      "en": "Slope, intercept and coordinates"
+    }
+  },
+  {
+    "id": "linear-q5",
+    "lesson": "linear",
+    "grade": 8,
+    "skill": "linear",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "y=3 là đường nào?",
+      "en": "What is y=3?"
+    },
+    "options": [
+      {
+        "vi": "Parabol",
+        "en": "Parabola"
+      },
+      {
+        "vi": "Đường ngang",
+        "en": "Horizontal line"
+      },
+      {
+        "vi": "Đường đứng",
+        "en": "Vertical line"
+      }
+    ],
+    "answer": 1,
+    "explanation": {
+      "vi": "Mọi x có cùng tung độ 3.",
+      "en": "All x-values have the same y-value 3."
+    },
+    "errorTags": [
+      "slope-intercept"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Hệ số góc, tung độ gốc và tọa độ",
+      "en": "Slope, intercept and coordinates"
+    }
+  },
+  {
+    "id": "linear-q6",
+    "lesson": "linear",
+    "grade": 8,
+    "skill": "linear",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Trong y=−2x+5, khi x tăng 1 thì y thế nào?",
+      "en": "For y=−2x+5, what happens when x increases by 1?"
+    },
+    "options": [
+      {
+        "vi": "Giảm 2",
+        "en": "Decreases by 2"
+      },
+      {
+        "vi": "Tăng 5",
+        "en": "Increases by 5"
+      },
+      {
+        "vi": "Tăng 2",
+        "en": "Increases by 2"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "vi": "Hệ số góc −2 là mức thay đổi y.",
+      "en": "The slope −2 is the change in y."
+    },
+    "errorTags": [
+      "slope-intercept"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Hệ số góc, tung độ gốc và tọa độ",
+      "en": "Slope, intercept and coordinates"
+    }
+  },
+  {
+    "id": "linear-q7",
+    "lesson": "linear",
+    "grade": 8,
+    "skill": "linear",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "y=−2x+6. Hoành độ giao trục Ox?",
+      "en": "y=−2x+6. x-intercept?"
+    },
+    "answer": 3,
+    "explanation": {
+      "vi": "Đặt y=0: −2x+6=0, x=3.",
+      "en": "Set y=0: −2x+6=0, x=3."
+    },
+    "errorTags": [
+      "slope-intercept"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "-6/(-2)",
+    "reviewFocus": {
+      "vi": "Hệ số góc, tung độ gốc và tọa độ",
+      "en": "Slope, intercept and coordinates"
+    }
+  },
+  {
+    "id": "linear-q8",
+    "lesson": "linear",
+    "grade": 8,
+    "skill": "linear",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Qua (1;5),(3;9). Tung độ gốc?",
+      "en": "Through (1,5),(3,9). y-intercept?"
+    },
+    "answer": 3,
+    "explanation": {
+      "vi": "a=(9−5)/2=2; b=5−2×1=3.",
+      "en": "Slope 2; b=5−2×1=3."
+    },
+    "errorTags": [
+      "slope-intercept"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "5-((9-5)/(3-1))*1",
+    "reviewFocus": {
+      "vi": "Hệ số góc, tung độ gốc và tọa độ",
+      "en": "Slope, intercept and coordinates"
+    }
+  },
+  {
+    "id": "systems-q1",
+    "lesson": "systems",
+    "grade": 9,
+    "skill": "systems",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "x+y=7, x−y=1. x=?",
+      "en": "x+y=7, x−y=1. x=?"
+    },
+    "answer": 4,
+    "explanation": {
+      "vi": "Cộng hai phương trình: 2x=8.",
+      "en": "Add both equations: 2x=8."
+    },
+    "errorTags": [
+      "simultaneous-solution"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(7+1)/2",
+    "reviewFocus": {
+      "vi": "Nghiệm thỏa mãn đồng thời hai phương trình",
+      "en": "Satisfying both equations simultaneously"
+    }
+  },
+  {
+    "id": "systems-q2",
+    "lesson": "systems",
+    "grade": 9,
+    "skill": "systems",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "x+y=7, x−y=1. y=?",
+      "en": "x+y=7, x−y=1. y=?"
+    },
+    "answer": 3,
+    "explanation": {
+      "vi": "x=4 rồi y=7−4=3.",
+      "en": "x=4, then y=7−4=3."
+    },
+    "errorTags": [
+      "simultaneous-solution"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "7-(7+1)/2",
+    "reviewFocus": {
+      "vi": "Nghiệm thỏa mãn đồng thời hai phương trình",
+      "en": "Satisfying both equations simultaneously"
+    }
+  },
+  {
+    "id": "systems-q3",
+    "lesson": "systems",
+    "grade": 9,
+    "skill": "systems",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "y=2x+1, y=−x+7. Hoành độ giao điểm?",
+      "en": "y=2x+1 and y=−x+7. Intersection x?"
+    },
+    "answer": 2,
+    "explanation": {
+      "vi": "3x=6 nên x=2.",
+      "en": "3x=6, so x=2."
+    },
+    "errorTags": [
+      "simultaneous-solution"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(7-1)/(2-(-1))",
+    "reviewFocus": {
+      "vi": "Nghiệm thỏa mãn đồng thời hai phương trình",
+      "en": "Satisfying both equations simultaneously"
+    }
+  },
+  {
+    "id": "systems-q4",
+    "lesson": "systems",
+    "grade": 9,
+    "skill": "systems",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Hệ ở câu trên: tung độ giao điểm? (y=2x+1; y=−x+7)",
+      "en": "For y=2x+1 and y=−x+7, intersection y?"
+    },
+    "answer": 5,
+    "explanation": {
+      "vi": "x=2, y=2×2+1=5.",
+      "en": "x=2, y=2×2+1=5."
+    },
+    "errorTags": [
+      "simultaneous-solution"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "2*2+1",
+    "reviewFocus": {
+      "vi": "Nghiệm thỏa mãn đồng thời hai phương trình",
+      "en": "Satisfying both equations simultaneously"
+    }
+  },
+  {
+    "id": "systems-q5",
+    "lesson": "systems",
+    "grade": 9,
+    "skill": "systems",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "y=2x+1, y=2x+3 có bao nhiêu nghiệm chung?",
+      "en": "How many common solutions for y=2x+1 and y=2x+3?"
+    },
+    "options": [
+      {
+        "vi": "Không có",
+        "en": "None"
+      },
+      {
+        "vi": "Một",
+        "en": "One"
+      },
+      {
+        "vi": "Vô số",
+        "en": "Infinitely many"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "vi": "Cùng hệ số góc nhưng khác tung độ gốc: song song phân biệt.",
+      "en": "Same slope, different intercepts: distinct parallel lines."
+    },
+    "errorTags": [
+      "simultaneous-solution"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Nghiệm thỏa mãn đồng thời hai phương trình",
+      "en": "Satisfying both equations simultaneously"
+    }
+  },
+  {
+    "id": "systems-q6",
+    "lesson": "systems",
+    "grade": 9,
+    "skill": "systems",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Một cặp số thỏa một phương trình nhưng sai phương trình còn lại có là nghiệm hệ?",
+      "en": "Is a pair satisfying only one equation a system solution?"
+    },
+    "options": [
+      {
+        "vi": "Có",
+        "en": "Yes"
+      },
+      {
+        "vi": "Tùy hình vẽ",
+        "en": "Depends on the drawing"
+      },
+      {
+        "vi": "Không",
+        "en": "No"
+      }
+    ],
+    "answer": 2,
+    "explanation": {
+      "vi": "Phải thỏa đồng thời mọi phương trình.",
+      "en": "Every equation must hold simultaneously."
+    },
+    "errorTags": [
+      "simultaneous-solution"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Nghiệm thỏa mãn đồng thời hai phương trình",
+      "en": "Satisfying both equations simultaneously"
+    }
+  },
+  {
+    "id": "systems-q7",
+    "lesson": "systems",
+    "grade": 9,
+    "skill": "systems",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "10 vé giá 20 hoặc 30, tổng 240. Số vé giá 30?",
+      "en": "10 tickets at 20 or 30, total 240. Number priced 30?"
+    },
+    "answer": 4,
+    "explanation": {
+      "vi": "20(10−y)+30y=240 nên y=4.",
+      "en": "20(10−y)+30y=240 gives y=4."
+    },
+    "errorTags": [
+      "simultaneous-solution"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(240-20*10)/(30-20)",
+    "reviewFocus": {
+      "vi": "Nghiệm thỏa mãn đồng thời hai phương trình",
+      "en": "Satisfying both equations simultaneously"
+    }
+  },
+  {
+    "id": "systems-q8",
+    "lesson": "systems",
+    "grade": 9,
+    "skill": "systems",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "2x+y=11, x−y=1. x=?",
+      "en": "2x+y=11, x−y=1. x=?"
+    },
+    "answer": 4,
+    "explanation": {
+      "vi": "Cộng: 3x=12 nên x=4.",
+      "en": "Add: 3x=12, so x=4."
+    },
+    "errorTags": [
+      "simultaneous-solution"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(11+1)/3",
+    "reviewFocus": {
+      "vi": "Nghiệm thỏa mãn đồng thời hai phương trình",
+      "en": "Satisfying both equations simultaneously"
+    }
+  },
+  {
+    "id": "quadratic-q1",
+    "lesson": "quadratic",
+    "grade": 9,
+    "skill": "quadratic",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "x²−5x+6=0. Δ=?",
+      "en": "x²−5x+6=0. Δ=?"
+    },
+    "answer": 1,
+    "explanation": {
+      "vi": "Δ=(−5)²−4×1×6=1.",
+      "en": "Δ=(−5)²−4×1×6=1."
+    },
+    "errorTags": [
+      "discriminant-roots"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(-5)**2-4*1*6",
+    "reviewFocus": {
+      "vi": "Biệt thức, số nghiệm và hệ số",
+      "en": "Discriminant, root counts and coefficients"
+    }
+  },
+  {
+    "id": "quadratic-q2",
+    "lesson": "quadratic",
+    "grade": 9,
+    "skill": "quadratic",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "x²−5x+6=0. Nghiệm nhỏ hơn?",
+      "en": "x²−5x+6=0. Smaller root?"
+    },
+    "answer": 2,
+    "explanation": {
+      "vi": "(5−√1)/2=2.",
+      "en": "(5−√1)/2=2."
+    },
+    "errorTags": [
+      "discriminant-roots"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(5-1)/2",
+    "reviewFocus": {
+      "vi": "Biệt thức, số nghiệm và hệ số",
+      "en": "Discriminant, root counts and coefficients"
+    }
+  },
+  {
+    "id": "quadratic-q3",
+    "lesson": "quadratic",
+    "grade": 9,
+    "skill": "quadratic",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "x²+4x+4=0. Nghiệm kép?",
+      "en": "x²+4x+4=0. Repeated root?"
+    },
+    "answer": -2,
+    "explanation": {
+      "vi": "Δ=0 nên x=−4/2=−2.",
+      "en": "Δ=0, so x=−4/2=−2."
+    },
+    "errorTags": [
+      "discriminant-roots"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "-4/2",
+    "reviewFocus": {
+      "vi": "Biệt thức, số nghiệm và hệ số",
+      "en": "Discriminant, root counts and coefficients"
+    }
+  },
+  {
+    "id": "quadratic-q4",
+    "lesson": "quadratic",
+    "grade": 9,
+    "skill": "quadratic",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "x²−5x+6=0. Tổng hai nghiệm?",
+      "en": "x²−5x+6=0. Sum of roots?"
+    },
+    "answer": 5,
+    "explanation": {
+      "vi": "−b/a=−(−5)/1=5.",
+      "en": "−b/a=5."
+    },
+    "errorTags": [
+      "discriminant-roots"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "-(-5)/1",
+    "reviewFocus": {
+      "vi": "Biệt thức, số nghiệm và hệ số",
+      "en": "Discriminant, root counts and coefficients"
+    }
+  },
+  {
+    "id": "quadratic-q5",
+    "lesson": "quadratic",
+    "grade": 9,
+    "skill": "quadratic",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Δ<0 cho bao nhiêu nghiệm thực?",
+      "en": "How many real roots when Δ<0?"
+    },
+    "options": [
+      {
+        "vi": "2",
+        "en": "2"
+      },
+      {
+        "vi": "0",
+        "en": "0"
+      },
+      {
+        "vi": "1",
+        "en": "1"
+      }
+    ],
+    "answer": 1,
+    "explanation": {
+      "vi": "Căn bậc hai của Δ âm không là số thực.",
+      "en": "A negative discriminant has no real square root."
+    },
+    "errorTags": [
+      "discriminant-roots"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Biệt thức, số nghiệm và hệ số",
+      "en": "Discriminant, root counts and coefficients"
+    }
+  },
+  {
+    "id": "quadratic-q6",
+    "lesson": "quadratic",
+    "grade": 9,
+    "skill": "quadratic",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Phương trình ax²+bx+c=0 là bậc hai khi nào?",
+      "en": "When is ax²+bx+c=0 quadratic?"
+    },
+    "options": [
+      {
+        "vi": "a≠0",
+        "en": "a≠0"
+      },
+      {
+        "vi": "b≠0",
+        "en": "b≠0"
+      },
+      {
+        "vi": "c≠0",
+        "en": "c≠0"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "vi": "Hệ số x² phải khác 0.",
+      "en": "The coefficient of x² must be nonzero."
+    },
+    "errorTags": [
+      "discriminant-roots"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Biệt thức, số nghiệm và hệ số",
+      "en": "Discriminant, root counts and coefficients"
+    }
+  },
+  {
+    "id": "quadratic-q7",
+    "lesson": "quadratic",
+    "grade": 9,
+    "skill": "quadratic",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "x(x+3)=40, x>0. x=?",
+      "en": "x(x+3)=40, x>0. x=?"
+    },
+    "answer": 5,
+    "explanation": {
+      "vi": "x²+3x−40=(x−5)(x+8); chỉ x=5 dương.",
+      "en": "Factor as (x−5)(x+8); only x=5 is positive."
+    },
+    "errorTags": [
+      "discriminant-roots"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "5",
+    "reviewFocus": {
+      "vi": "Biệt thức, số nghiệm và hệ số",
+      "en": "Discriminant, root counts and coefficients"
+    }
+  },
+  {
+    "id": "quadratic-q8",
+    "lesson": "quadratic",
+    "grade": 9,
+    "skill": "quadratic",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "2x²−8x+6=0. Tích hai nghiệm?",
+      "en": "2x²−8x+6=0. Product of roots?"
+    },
+    "answer": 3,
+    "explanation": {
+      "vi": "c/a=6/2=3.",
+      "en": "c/a=6/2=3."
+    },
+    "errorTags": [
+      "discriminant-roots"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "6/2",
+    "reviewFocus": {
+      "vi": "Biệt thức, số nghiệm và hệ số",
+      "en": "Discriminant, root counts and coefficients"
+    }
+  },
+  {
+    "id": "trigonometry-q1",
+    "lesson": "trigonometry",
+    "grade": 9,
+    "skill": "trigonometry",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "d=10 m, α=45°, mắt 1,5 m. H (m)?",
+      "en": "d=10 m, α=45°, eye height 1.5 m. H (m)?"
+    },
+    "answer": 11.5,
+    "explanation": {
+      "vi": "H=10×tan45°+1,5=11,5.",
+      "en": "H=10×tan45°+1.5=11.5."
+    },
+    "errorTags": [
+      "trig-side-angle"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "10*1+1.5",
+    "reviewFocus": {
+      "vi": "Cạnh đối/kề, góc và chiều cao mắt",
+      "en": "Opposite/adjacent sides, angles and eye height"
+    }
+  },
+  {
+    "id": "trigonometry-q2",
+    "lesson": "trigonometry",
+    "grade": 9,
+    "skill": "trigonometry",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Đối=3, kề=4. tanα=?",
+      "en": "Opposite=3, adjacent=4. tanα=?"
+    },
+    "answer": 0.75,
+    "explanation": {
+      "vi": "tan=đối/kề=3/4.",
+      "en": "tan=opposite/adjacent=3/4."
+    },
+    "errorTags": [
+      "trig-side-angle"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "3/4",
+    "reviewFocus": {
+      "vi": "Cạnh đối/kề, góc và chiều cao mắt",
+      "en": "Opposite/adjacent sides, angles and eye height"
+    }
+  },
+  {
+    "id": "trigonometry-q3",
+    "lesson": "trigonometry",
+    "grade": 9,
+    "skill": "trigonometry",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Đối=3, huyền=5. sinα=?",
+      "en": "Opposite=3, hypotenuse=5. sinα=?"
+    },
+    "answer": 0.6,
+    "explanation": {
+      "vi": "sin=đối/huyền=3/5.",
+      "en": "sin=opposite/hypotenuse=3/5."
+    },
+    "errorTags": [
+      "trig-side-angle"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "3/5",
+    "reviewFocus": {
+      "vi": "Cạnh đối/kề, góc và chiều cao mắt",
+      "en": "Opposite/adjacent sides, angles and eye height"
+    }
+  },
+  {
+    "id": "trigonometry-q4",
+    "lesson": "trigonometry",
+    "grade": 9,
+    "skill": "trigonometry",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "Kề=4, huyền=5. cosα=?",
+      "en": "Adjacent=4, hypotenuse=5. cosα=?"
+    },
+    "answer": 0.8,
+    "explanation": {
+      "vi": "cos=kề/huyền=4/5.",
+      "en": "cos=adjacent/hypotenuse=4/5."
+    },
+    "errorTags": [
+      "trig-side-angle"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "4/5",
+    "reviewFocus": {
+      "vi": "Cạnh đối/kề, góc và chiều cao mắt",
+      "en": "Opposite/adjacent sides, angles and eye height"
+    }
+  },
+  {
+    "id": "trigonometry-q5",
+    "lesson": "trigonometry",
+    "grade": 9,
+    "skill": "trigonometry",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "tanα là tỉ số nào?",
+      "en": "Which ratio is tanα?"
+    },
+    "options": [
+      {
+        "vi": "Kề/huyền",
+        "en": "Adjacent/hypotenuse"
+      },
+      {
+        "vi": "Đối/kề",
+        "en": "Opposite/adjacent"
+      },
+      {
+        "vi": "Đối/huyền",
+        "en": "Opposite/hypotenuse"
+      }
+    ],
+    "answer": 1,
+    "explanation": {
+      "vi": "tan dùng cạnh đối và cạnh kề theo góc đang xét.",
+      "en": "Tangent uses opposite and adjacent relative to the angle."
+    },
+    "errorTags": [
+      "trig-side-angle"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Cạnh đối/kề, góc và chiều cao mắt",
+      "en": "Opposite/adjacent sides, angles and eye height"
+    }
+  },
+  {
+    "id": "trigonometry-q6",
+    "lesson": "trigonometry",
+    "grade": 9,
+    "skill": "trigonometry",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Công thức đo H=d tanα+h cần giả thiết gì?",
+      "en": "What does H=d tanα+h assume?"
+    },
+    "options": [
+      {
+        "vi": "Đất ngang, vật thẳng đứng",
+        "en": "Level ground and vertical object"
+      },
+      {
+        "vi": "Mọi địa hình",
+        "en": "Any terrain"
+      },
+      {
+        "vi": "Không cần biết chiều cao mắt",
+        "en": "Eye height is unnecessary"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "vi": "Nếu đất dốc phải điều chỉnh mô hình.",
+      "en": "Sloping ground requires a different model."
+    },
+    "errorTags": [
+      "trig-side-angle"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Cạnh đối/kề, góc và chiều cao mắt",
+      "en": "Opposite/adjacent sides, angles and eye height"
+    }
+  },
+  {
+    "id": "trigonometry-q7",
+    "lesson": "trigonometry",
+    "grade": 9,
+    "skill": "trigonometry",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "H=21,5, mắt=1,5, góc=45°. Khoảng cách d?",
+      "en": "H=21.5, eye=1.5, angle=45°. Distance d?"
+    },
+    "answer": 20,
+    "explanation": {
+      "vi": "d=(H−h)/tan45°=20.",
+      "en": "d=(H−h)/tan45°=20."
+    },
+    "errorTags": [
+      "trig-side-angle"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "(21.5-1.5)/1",
+    "reviewFocus": {
+      "vi": "Cạnh đối/kề, góc và chiều cao mắt",
+      "en": "Opposite/adjacent sides, angles and eye height"
+    }
+  },
+  {
+    "id": "trigonometry-q8",
+    "lesson": "trigonometry",
+    "grade": 9,
+    "skill": "trigonometry",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "d=12, tanα=0,75, mắt=1,6. H=?",
+      "en": "d=12, tanα=0.75, eye=1.6. H=?"
+    },
+    "answer": 10.6,
+    "explanation": {
+      "vi": "H=12×0,75+1,6=10,6.",
+      "en": "H=12×0.75+1.6=10.6."
+    },
+    "errorTags": [
+      "trig-side-angle"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "12*0.75+1.6",
+    "reviewFocus": {
+      "vi": "Cạnh đối/kề, góc và chiều cao mắt",
+      "en": "Opposite/adjacent sides, angles and eye height"
+    }
+  },
+  {
+    "id": "circles-q1",
+    "lesson": "circles",
+    "grade": 9,
+    "skill": "circles",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Góc ở tâm 80°. Góc nội tiếp cùng chắn cung?",
+      "en": "Central angle 80°. Inscribed angle on the same arc?"
+    },
+    "answer": 40,
+    "explanation": {
+      "vi": "Góc nội tiếp bằng nửa: 40°.",
+      "en": "The inscribed angle is half: 40°."
+    },
+    "errorTags": [
+      "arc-angle-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "80/2",
+    "reviewFocus": {
+      "vi": "Góc ở tâm, nội tiếp và cung bị chắn",
+      "en": "Central/inscribed angles and intercepted arcs"
+    }
+  },
+  {
+    "id": "circles-q2",
+    "lesson": "circles",
+    "grade": 9,
+    "skill": "circles",
+    "difficulty": 1,
+    "type": "number",
+    "prompt": {
+      "vi": "Góc nội tiếp 35°. Cung bị chắn (độ)?",
+      "en": "Inscribed angle 35°. Intercepted arc in degrees?"
+    },
+    "answer": 70,
+    "explanation": {
+      "vi": "Số đo cung bằng 2×35=70°.",
+      "en": "The arc measures 2×35=70°."
+    },
+    "errorTags": [
+      "arc-angle-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "35*2",
+    "reviewFocus": {
+      "vi": "Góc ở tâm, nội tiếp và cung bị chắn",
+      "en": "Central/inscribed angles and intercepted arcs"
+    }
+  },
+  {
+    "id": "circles-q3",
+    "lesson": "circles",
+    "grade": 9,
+    "skill": "circles",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "r=6, góc quạt=60°. Độ dài cung bằng kπ. k=?",
+      "en": "r=6, sector 60°. Arc length=kπ. k=?"
+    },
+    "answer": 2,
+    "explanation": {
+      "vi": "(60/360)×2×6=2.",
+      "en": "(60/360)×2×6=2."
+    },
+    "errorTags": [
+      "arc-angle-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "60/360*2*6",
+    "reviewFocus": {
+      "vi": "Góc ở tâm, nội tiếp và cung bị chắn",
+      "en": "Central/inscribed angles and intercepted arcs"
+    }
+  },
+  {
+    "id": "circles-q4",
+    "lesson": "circles",
+    "grade": 9,
+    "skill": "circles",
+    "difficulty": 2,
+    "type": "number",
+    "prompt": {
+      "vi": "r=6, góc=60°. Diện tích quạt bằng kπ. k=?",
+      "en": "r=6, angle 60°. Sector area=kπ. k=?"
+    },
+    "answer": 6,
+    "explanation": {
+      "vi": "(60/360)×6²=6.",
+      "en": "(60/360)×6²=6."
+    },
+    "errorTags": [
+      "arc-angle-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "60/360*6**2",
+    "reviewFocus": {
+      "vi": "Góc ở tâm, nội tiếp và cung bị chắn",
+      "en": "Central/inscribed angles and intercepted arcs"
+    }
+  },
+  {
+    "id": "circles-q5",
+    "lesson": "circles",
+    "grade": 9,
+    "skill": "circles",
+    "difficulty": 1,
+    "type": "choice",
+    "prompt": {
+      "vi": "Góc nội tiếp có đỉnh ở đâu?",
+      "en": "Where is an inscribed-angle vertex?"
+    },
+    "options": [
+      {
+        "vi": "Trên đường tròn",
+        "en": "On the circle"
+      },
+      {
+        "vi": "Tại tâm",
+        "en": "At the centre"
+      },
+      {
+        "vi": "Bất kỳ bên trong",
+        "en": "Anywhere inside"
+      }
+    ],
+    "answer": 0,
+    "explanation": {
+      "vi": "Đỉnh nằm trên đường tròn, hai cạnh chứa dây.",
+      "en": "The vertex is on the circle and the sides follow chords."
+    },
+    "errorTags": [
+      "arc-angle-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Góc ở tâm, nội tiếp và cung bị chắn",
+      "en": "Central/inscribed angles and intercepted arcs"
+    }
+  },
+  {
+    "id": "circles-q6",
+    "lesson": "circles",
+    "grade": 9,
+    "skill": "circles",
+    "difficulty": 2,
+    "type": "choice",
+    "prompt": {
+      "vi": "Cung bị chắn của góc APB có chứa P không?",
+      "en": "Does the arc intercepted by APB contain P?"
+    },
+    "options": [
+      {
+        "vi": "Có",
+        "en": "Yes"
+      },
+      {
+        "vi": "Luôn là đường kính",
+        "en": "Always a diameter"
+      },
+      {
+        "vi": "Không",
+        "en": "No"
+      }
+    ],
+    "answer": 2,
+    "explanation": {
+      "vi": "Phải chọn cung AB không chứa đỉnh P.",
+      "en": "Choose the AB arc that excludes P."
+    },
+    "errorTags": [
+      "arc-angle-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "reviewFocus": {
+      "vi": "Góc ở tâm, nội tiếp và cung bị chắn",
+      "en": "Central/inscribed angles and intercepted arcs"
+    }
+  },
+  {
+    "id": "circles-q7",
+    "lesson": "circles",
+    "grade": 9,
+    "skill": "circles",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "Góc nội tiếp chắn nửa đường tròn bao nhiêu độ?",
+      "en": "Inscribed angle intercepting a semicircle, in degrees?"
+    },
+    "answer": 90,
+    "explanation": {
+      "vi": "Nửa đường tròn 180°, một nửa là 90°.",
+      "en": "The arc is 180°; half is 90°."
+    },
+    "errorTags": [
+      "arc-angle-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "180/2",
+    "reviewFocus": {
+      "vi": "Góc ở tâm, nội tiếp và cung bị chắn",
+      "en": "Central/inscribed angles and intercepted arcs"
+    }
+  },
+  {
+    "id": "circles-q8",
+    "lesson": "circles",
+    "grade": 9,
+    "skill": "circles",
+    "difficulty": 3,
+    "type": "number",
+    "prompt": {
+      "vi": "r=12, góc=120°. Độ dài cung bằng kπ. k=?",
+      "en": "r=12, angle 120°. Arc length=kπ. k=?"
+    },
+    "answer": 8,
+    "explanation": {
+      "vi": "(120/360)×2×12=8.",
+      "en": "(120/360)×2×12=8."
+    },
+    "errorTags": [
+      "arc-angle-condition"
+    ],
+    "reviewStatus": "pending",
+    "source": "MathBridge original",
+    "tolerance": 1e-06,
+    "calc": "120/360*2*12",
+    "reviewFocus": {
+      "vi": "Góc ở tâm, nội tiếp và cung bị chắn",
+      "en": "Central/inscribed angles and intercepted arcs"
+    }
+  }
+]

@@ -1,0 +1,2138 @@
+[
+  {
+    "id": "integers",
+    "topic": "6A04",
+    "grade": 6,
+    "strand": "algebra",
+    "title": {
+      "vi": "Số nguyên: đi qua số 0",
+      "en": "Integers: crossing zero"
+    },
+    "model": "numberline",
+    "prerequisites": [],
+    "objectives": [
+      {
+        "vi": "So sánh các số nguyên trên trục số",
+        "en": "Compare integers on a number line"
+      },
+      {
+        "vi": "Giải thích phép cộng số âm bằng dịch chuyển",
+        "en": "Explain adding negatives using movement"
+      },
+      {
+        "vi": "Tính và kiểm tra một thay đổi nhiệt độ",
+        "en": "Calculate and check a temperature change"
+      }
+    ],
+    "warmup": {
+      "vi": "Nhiệt độ là −3°C, tăng 7°C. Có phải kết quả vẫn âm? Hãy dự đoán trước khi kéo.",
+      "en": "The temperature is −3°C and rises by 7°C. Will it stay negative? Predict before moving the slider."
+    },
+    "discovery": {
+      "vi": "Đặt điểm xuất phát −3, bước nhảy +7. Đổi dấu bước nhảy; mô tả chiều di chuyển.",
+      "en": "Start at −3 with a jump of +7. Reverse the jump and describe the direction."
+    },
+    "theory": [
+      {
+        "vi": "Số ở bên phải lớn hơn số ở bên trái.",
+        "en": "Numbers further right are greater."
+      },
+      {
+        "vi": "Cộng số dương: sang phải; cộng số âm: sang trái.",
+        "en": "Add a positive number: move right; add a negative: move left."
+      },
+      {
+        "vi": "Trừ một số là cộng số đối của số đó. Số đối của −4 là 4.",
+        "en": "Subtract a number by adding its opposite. The opposite of −4 is 4."
+      }
+    ],
+    "formula": "a-b=a+(-b)",
+    "examples": [
+      {
+        "title": {
+          "vi": "−3 + 7",
+          "en": "−3 + 7"
+        },
+        "steps": [
+          {
+            "vi": "Xuất phát tại −3.",
+            "en": "Start at −3."
+          },
+          {
+            "vi": "Sang phải 7 đơn vị vì cộng 7.",
+            "en": "Move 7 units right because we add 7."
+          },
+          {
+            "vi": "Đến 4, nên −3 + 7 = 4.",
+            "en": "Arrive at 4, so −3 + 7 = 4."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "5 − (−2)",
+          "en": "5 − (−2)"
+        },
+        "steps": [
+          {
+            "vi": "Đổi phép trừ thành cộng số đối.",
+            "en": "Replace subtraction with addition of the opposite."
+          },
+          {
+            "vi": "Số đối của −2 là +2.",
+            "en": "The opposite of −2 is +2."
+          },
+          {
+            "vi": "5 + 2 = 7; kết quả lớn hơn 5.",
+            "en": "5 + 2 = 7; the result is greater than 5."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Giả định nhiệt độ buổi sáng −2°C, trưa tăng 6°C, tối giảm 9°C. Viết biểu thức và giải thích mỗi dấu. Tiêu chí: đủ ba thời điểm, đúng phép tính và đơn vị.",
+      "en": "Suppose the morning is −2°C, noon rises 6°C, then evening drops 9°C. Write an expression and explain each sign. Criteria: three times, correct operations and units."
+    },
+    "summary": [
+      {
+        "vi": "Trục số giúp so sánh và kiểm tra dấu.",
+        "en": "Use a number line to compare and check signs."
+      },
+      {
+        "vi": "Trừ số âm có thể làm kết quả tăng.",
+        "en": "Subtracting a negative can increase the result."
+      },
+      {
+        "vi": "Luôn ghi đơn vị trong bài thực tế.",
+        "en": "Keep units in real-world problems."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "integers-q1",
+      "integers-q2",
+      "integers-q3",
+      "integers-q4",
+      "integers-q5",
+      "integers-q6",
+      "integers-q7",
+      "integers-q8"
+    ]
+  },
+  {
+    "id": "fractions",
+    "topic": "6A05",
+    "grade": 6,
+    "strand": "algebra",
+    "title": {
+      "vi": "Phân số: vì sao phải quy đồng?",
+      "en": "Fractions: why use a common denominator?"
+    },
+    "model": "fractions",
+    "prerequisites": [
+      "integers"
+    ],
+    "objectives": [
+      {
+        "vi": "Biểu diễn phân số bằng phần bằng nhau",
+        "en": "Represent fractions using equal parts"
+      },
+      {
+        "vi": "Quy đồng và cộng hai phân số",
+        "en": "Find common denominators and add fractions"
+      },
+      {
+        "vi": "Giải thích lỗi cộng cả tử và mẫu",
+        "en": "Explain why adding denominators is wrong"
+      }
+    ],
+    "warmup": {
+      "vi": "Ăn 1/2 chiếc bánh rồi thêm 1/3 chiếc cùng cỡ. Tổng có phải 2/5 không?",
+      "en": "You eat 1/2 of a cake, then 1/3 of an equally sized cake. Is the total 2/5?"
+    },
+    "discovery": {
+      "vi": "Giữ nguyên một đơn vị. Chuyển hai thanh sang mẫu số chung và đếm số phần được tô.",
+      "en": "Keep the same whole. Convert both bars to common units and count shaded parts."
+    },
+    "theory": [
+      {
+        "vi": "Mẫu số cho biết một đơn vị được chia thành bao nhiêu phần bằng nhau; mẫu khác 0.",
+        "en": "The denominator counts equal parts in a whole and must not be zero."
+      },
+      {
+        "vi": "Nhân cả tử và mẫu với cùng một số khác 0 giữ nguyên giá trị.",
+        "en": "Multiplying numerator and denominator by the same nonzero number preserves value."
+      },
+      {
+        "vi": "Chỉ cộng số phần khi các phần có cùng kích thước; không cộng mẫu.",
+        "en": "Add counts only when the pieces have the same size; do not add denominators."
+      }
+    ],
+    "formula": "\\frac{a}{b}+\\frac{c}{d}=\\frac{ad+bc}{bd}\\quad(bd\\ne0)",
+    "examples": [
+      {
+        "title": {
+          "vi": "1/2 + 1/3",
+          "en": "1/2 + 1/3"
+        },
+        "steps": [
+          {
+            "vi": "Mẫu chung là 6.",
+            "en": "A common denominator is 6."
+          },
+          {
+            "vi": "1/2 = 3/6 và 1/3 = 2/6.",
+            "en": "1/2 = 3/6 and 1/3 = 2/6."
+          },
+          {
+            "vi": "Cộng số phần: 3/6 + 2/6 = 5/6.",
+            "en": "Add the pieces: 3/6 + 2/6 = 5/6."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "3/4 − 1/6",
+          "en": "3/4 − 1/6"
+        },
+        "steps": [
+          {
+            "vi": "Chọn mẫu chung 12.",
+            "en": "Choose denominator 12."
+          },
+          {
+            "vi": "3/4 = 9/12; 1/6 = 2/12.",
+            "en": "3/4 = 9/12; 1/6 = 2/12."
+          },
+          {
+            "vi": "9/12 − 2/12 = 7/12.",
+            "en": "9/12 − 2/12 = 7/12."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Một nhóm dùng 2/5 tấm bìa buổi sáng, 1/4 buổi chiều. Tìm phần còn lại và kiểm tra tổng các phần bằng 1. Tiêu chí: cùng đơn vị, quy đồng đúng, giải thích kết quả.",
+      "en": "A group uses 2/5 of a card in the morning and 1/4 later. Find what remains and verify the parts add to 1. Criteria: same whole, correct common denominator, explanation."
+    },
+    "summary": [
+      {
+        "vi": "Cùng mẫu rồi mới cộng tử.",
+        "en": "Use a common denominator before adding numerators."
+      },
+      {
+        "vi": "Giữ nguyên đơn vị toàn thể.",
+        "en": "Keep the same whole."
+      },
+      {
+        "vi": "Rút gọn bằng cách chia cả tử và mẫu.",
+        "en": "Simplify by dividing numerator and denominator together."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "fractions-q1",
+      "fractions-q2",
+      "fractions-q3",
+      "fractions-q4",
+      "fractions-q5",
+      "fractions-q6",
+      "fractions-q7",
+      "fractions-q8"
+    ]
+  },
+  {
+    "id": "symmetry",
+    "topic": "6G03",
+    "grade": 6,
+    "strand": "geometry",
+    "title": {
+      "vi": "Đối xứng trong hoa văn",
+      "en": "Symmetry in patterns"
+    },
+    "model": "symmetry",
+    "prerequisites": [],
+    "objectives": [
+      {
+        "vi": "Nhận biết trục đối xứng",
+        "en": "Identify a line of symmetry"
+      },
+      {
+        "vi": "Dựng ảnh của điểm qua trục",
+        "en": "Reflect a point across a line"
+      },
+      {
+        "vi": "Phân biệt đối xứng trục và tâm",
+        "en": "Distinguish reflection and central symmetry"
+      }
+    ],
+    "warmup": {
+      "vi": "Gấp một hoa văn theo đường giữa: hai nửa có luôn trùng nhau? Nêu một phản ví dụ.",
+      "en": "If a pattern is folded along its middle, will both halves always overlap? Give a counterexample."
+    },
+    "discovery": {
+      "vi": "Dịch chuyển điểm A. Quan sát A và A′ cách trục cùng một khoảng; thử chế độ đối xứng tâm.",
+      "en": "Move A. Observe equal distances of A and A′ from the axis; try central symmetry."
+    },
+    "theory": [
+      {
+        "vi": "Trục đối xứng là đường mà phép gấp qua đó làm hình trùng với chính nó.",
+        "en": "A symmetry axis is a line across which folding maps a shape onto itself."
+      },
+      {
+        "vi": "Đoạn nối một điểm và ảnh vuông góc với trục; trục đi qua trung điểm.",
+        "en": "The segment joining a point and its image is perpendicular to the axis, which bisects it."
+      },
+      {
+        "vi": "Đối xứng tâm O: O là trung điểm AA′. Hình bình hành có tâm đối xứng nhưng không phải luôn có trục.",
+        "en": "For central symmetry about O, O is the midpoint of AA′. A parallelogram has central symmetry but need not have a reflection axis."
+      }
+    ],
+    "formula": "(x,y)\\xrightarrow{\\text{reflection in }Oy}(-x,y)",
+    "examples": [
+      {
+        "title": {
+          "vi": "Ảnh của A(3; 2) qua Oy",
+          "en": "Reflect A(3, 2) across the y-axis"
+        },
+        "steps": [
+          {
+            "vi": "Giữ tung độ vì khoảng cao không đổi.",
+            "en": "Keep the y-coordinate."
+          },
+          {
+            "vi": "Đổi dấu hoành độ để sang phía đối diện.",
+            "en": "Reverse x to reach the opposite side."
+          },
+          {
+            "vi": "A′(−3; 2), hai điểm cách Oy 3 đơn vị.",
+            "en": "A′(−3, 2); both are 3 units from the y-axis."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Đối xứng tâm O của B(2; −1)",
+          "en": "Reflect B(2, −1) about O"
+        },
+        "steps": [
+          {
+            "vi": "O phải là trung điểm BB′.",
+            "en": "O must be the midpoint of BB′."
+          },
+          {
+            "vi": "Đổi dấu cả hai tọa độ.",
+            "en": "Reverse both coordinates."
+          },
+          {
+            "vi": "B′(−2; 1); không phải (−2; −1).",
+            "en": "B′(−2, 1), not (−2, −1)."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Tự thiết kế một họa tiết trên lưới, lấy cảm hứng hoa văn thổ cẩm nhưng không sao chép mẫu. Chỉ rõ trục và kiểm tra ba cặp điểm.",
+      "en": "Design an original grid pattern inspired by woven textiles. Mark an axis and verify three pairs of reflected points."
+    },
+    "summary": [
+      {
+        "vi": "Điểm và ảnh cách đều trục.",
+        "en": "A point and its image are equally far from the axis."
+      },
+      {
+        "vi": "Đối xứng tâm đổi cả hai tọa độ khi tâm là O.",
+        "en": "Central symmetry about O reverses both coordinates."
+      },
+      {
+        "vi": "Quan sát gợi ý; kiểm tra khoảng cách xác nhận.",
+        "en": "Observation suggests; distance checks confirm."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "symmetry-q1",
+      "symmetry-q2",
+      "symmetry-q3",
+      "symmetry-q4",
+      "symmetry-q5",
+      "symmetry-q6",
+      "symmetry-q7",
+      "symmetry-q8"
+    ]
+  },
+  {
+    "id": "probability",
+    "topic": "6D02",
+    "grade": 6,
+    "strand": "data",
+    "title": {
+      "vi": "Xác suất: thí nghiệm và dự đoán",
+      "en": "Probability: experiments and predictions"
+    },
+    "model": "probability",
+    "prerequisites": [
+      "fractions"
+    ],
+    "objectives": [
+      {
+        "vi": "Liệt kê kết quả đồng xu và xúc xắc",
+        "en": "List coin and die outcomes"
+      },
+      {
+        "vi": "Tính tần suất một sự kiện",
+        "en": "Calculate relative frequency"
+      },
+      {
+        "vi": "Giải thích dao động giữa các lần thử",
+        "en": "Explain variation between trials"
+      }
+    ],
+    "warmup": {
+      "vi": "Tung đồng xu 10 lần có bắt buộc 5 lần ngửa không?",
+      "en": "Must 10 coin flips produce exactly 5 heads?"
+    },
+    "discovery": {
+      "vi": "Dự đoán trước, tung 10 rồi 100 lần. So sánh tần suất ngửa với 1/2.",
+      "en": "Predict first, then run 10 and 100 flips. Compare the heads frequency with 1/2."
+    },
+    "theory": [
+      {
+        "vi": "Tần suất thực nghiệm = số lần sự kiện xảy ra / tổng số lần thử, khi đã có ít nhất một lần thử.",
+        "en": "Experimental relative frequency is the event count divided by trials, with at least one trial."
+      },
+      {
+        "vi": "Đồng xu cân đối có hai kết quả đồng khả năng; xác suất ngửa là 1/2.",
+        "en": "A fair coin has two equally likely outcomes; heads has probability 1/2."
+      },
+      {
+        "vi": "Tần suất có thể khác xác suất lý thuyết; tăng số lần thử không bảo đảm mọi lần đều gần hơn.",
+        "en": "Frequency can differ from theoretical probability; more trials do not guarantee improvement every time."
+      }
+    ],
+    "formula": "f=\\frac{m}{n}\\quad(n>0)",
+    "examples": [
+      {
+        "title": {
+          "vi": "12 lần ngửa trong 20 lần",
+          "en": "12 heads in 20 flips"
+        },
+        "steps": [
+          {
+            "vi": "Sự kiện quan tâm là ngửa: m = 12.",
+            "en": "The event is heads: m = 12."
+          },
+          {
+            "vi": "Tổng lần thử n = 20.",
+            "en": "The trial count is n = 20."
+          },
+          {
+            "vi": "f = 12/20 = 0,6 = 60%.",
+            "en": "f = 12/20 = 0.6 = 60%."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Số chẵn trên xúc xắc",
+          "en": "Even outcomes on a die"
+        },
+        "steps": [
+          {
+            "vi": "Kết quả có thể: 1, 2, 3, 4, 5, 6.",
+            "en": "Possible outcomes: 1, 2, 3, 4, 5, 6."
+          },
+          {
+            "vi": "Số chẵn: 2, 4, 6 — có 3 kết quả.",
+            "en": "Even outcomes: 2, 4, 6 — three outcomes."
+          },
+          {
+            "vi": "Với xúc xắc cân đối: P = 3/6 = 1/2.",
+            "en": "For a fair die: P = 3/6 = 1/2."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Thiết kế thí nghiệm 30 lần với đồng xu. Ghi bảng, tính tần suất và nêu một hạn chế của kết luận. Không suy ra đồng xu lệch chỉ từ một loạt nhỏ.",
+      "en": "Design a 30-flip coin experiment. Record results, calculate frequency and state one limitation. Do not conclude bias from a single small sample."
+    },
+    "summary": [
+      {
+        "vi": "Ghi rõ sự kiện và số lần thử.",
+        "en": "Specify the event and trial count."
+      },
+      {
+        "vi": "Ngẫu nhiên không có nghĩa là luôn chia đều.",
+        "en": "Random does not mean always evenly split."
+      },
+      {
+        "vi": "Không chia cho 0 khi chưa thử.",
+        "en": "Do not divide by zero before any trial."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "probability-q1",
+      "probability-q2",
+      "probability-q3",
+      "probability-q4",
+      "probability-q5",
+      "probability-q6",
+      "probability-q7",
+      "probability-q8"
+    ]
+  },
+  {
+    "id": "proportion",
+    "topic": "7A04",
+    "grade": 7,
+    "strand": "algebra",
+    "title": {
+      "vi": "Tỉ lệ thức và chia theo tỉ lệ",
+      "en": "Proportions and sharing in a ratio"
+    },
+    "model": "proportion",
+    "prerequisites": [
+      "fractions"
+    ],
+    "objectives": [
+      {
+        "vi": "Kiểm tra một tỉ lệ thức bằng tích chéo",
+        "en": "Check a proportion with cross products"
+      },
+      {
+        "vi": "Tìm số chưa biết",
+        "en": "Find a missing value"
+      },
+      {
+        "vi": "Chia một tổng theo tỉ lệ",
+        "en": "Divide a total in a given ratio"
+      }
+    ],
+    "warmup": {
+      "vi": "Pha 2 cốc si-rô với 5 cốc nước. Nếu dùng 6 cốc si-rô, cần bao nhiêu nước để giữ vị?",
+      "en": "Mix 2 cups of syrup with 5 cups of water. With 6 cups of syrup, how much water preserves the taste?"
+    },
+    "discovery": {
+      "vi": "Thay đổi số phần và quan sát bảng tỉ lệ. Phân biệt tăng cùng số lượng và nhân cùng hệ số.",
+      "en": "Vary the number of parts and observe the ratio table. Distinguish adding equal amounts from multiplying by the same factor."
+    },
+    "theory": [
+      {
+        "vi": "Tỉ lệ thức a/b = c/d yêu cầu b và d khác 0.",
+        "en": "A proportion a/b = c/d requires nonzero b and d."
+      },
+      {
+        "vi": "Hai tỉ số bằng nhau khi ad = bc.",
+        "en": "The ratios are equal exactly when ad = bc."
+      },
+      {
+        "vi": "Chia T theo m:n với m,n dương: mỗi phần là T/(m+n).",
+        "en": "To split T in positive ratio m:n, one part is T/(m+n)."
+      }
+    ],
+    "formula": "\\frac ab=\\frac cd\\iff ad=bc\\quad(bd\\ne0)",
+    "examples": [
+      {
+        "title": {
+          "vi": "x/6 = 2/3",
+          "en": "x/6 = 2/3"
+        },
+        "steps": [
+          {
+            "vi": "Nhân chéo: 3x = 12.",
+            "en": "Cross multiply: 3x = 12."
+          },
+          {
+            "vi": "Chia hai vế cho 3: x = 4.",
+            "en": "Divide both sides by 3: x = 4."
+          },
+          {
+            "vi": "Kiểm tra 4/6 = 2/3.",
+            "en": "Check 4/6 = 2/3."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Chia 120 theo 2:3",
+          "en": "Split 120 in ratio 2:3"
+        },
+        "steps": [
+          {
+            "vi": "Tổng số phần là 2 + 3 = 5.",
+            "en": "There are 2 + 3 = 5 parts."
+          },
+          {
+            "vi": "Mỗi phần bằng 120/5 = 24.",
+            "en": "Each part is 120/5 = 24."
+          },
+          {
+            "vi": "Hai phần: 48 và 72; tổng 120, tỉ số 2/3.",
+            "en": "The shares are 48 and 72: total 120, ratio 2/3."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Chia ngân sách giả định 350 nghìn đồng cho vật liệu và trang trí theo 5:2. Lập bảng, kiểm tra tổng và thảo luận làm tròn tiền.",
+      "en": "Split a hypothetical VND 350,000 budget between materials and decoration in ratio 5:2. Make a table, check the total and discuss rounding."
+    },
+    "summary": [
+      {
+        "vi": "Tích chéo giúp kiểm tra, không bỏ điều kiện mẫu.",
+        "en": "Cross products help; keep denominator conditions."
+      },
+      {
+        "vi": "Chia theo tỉ lệ phải dùng tổng số phần.",
+        "en": "Ratio sharing uses the sum of parts."
+      },
+      {
+        "vi": "Kiểm tra cả tổng và tỉ số.",
+        "en": "Check both total and ratio."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "proportion-q1",
+      "proportion-q2",
+      "proportion-q3",
+      "proportion-q4",
+      "proportion-q5",
+      "proportion-q6",
+      "proportion-q7",
+      "proportion-q8"
+    ]
+  },
+  {
+    "id": "triangles",
+    "topic": "7G03",
+    "grade": 7,
+    "strand": "geometry",
+    "title": {
+      "vi": "Tam giác bằng nhau và lập luận c.c.c",
+      "en": "Triangle congruence and SSS reasoning"
+    },
+    "model": "triangle",
+    "prerequisites": [],
+    "objectives": [
+      {
+        "vi": "Kiểm tra ba cạnh có tạo thành tam giác",
+        "en": "Check whether three lengths form a triangle"
+      },
+      {
+        "vi": "Ghép đúng các đỉnh tương ứng",
+        "en": "Match corresponding vertices"
+      },
+      {
+        "vi": "Lập luận bằng nhau theo c.c.c",
+        "en": "Build a valid SSS congruence argument"
+      }
+    ],
+    "warmup": {
+      "vi": "Ba que dài 2, 3, 6 có ghép được tam giác không? Đừng chỉ nhìn hình.",
+      "en": "Can sticks of lengths 2, 3, 6 form a triangle? Do not rely on a sketch."
+    },
+    "discovery": {
+      "vi": "Thay ba cạnh. Quan sát trường hợp tổng hai cạnh bằng cạnh còn lại; khi đó không có tam giác.",
+      "en": "Vary three sides. Observe equality in the triangle inequality: the triangle collapses."
+    },
+    "theory": [
+      {
+        "vi": "Tổng hai cạnh bất kỳ phải lớn hơn cạnh còn lại.",
+        "en": "Any two side lengths must sum to more than the third."
+      },
+      {
+        "vi": "Ba cặp cạnh tương ứng bằng nhau cho hai tam giác bằng nhau theo c.c.c.",
+        "en": "Three equal corresponding side pairs establish SSS congruence."
+      },
+      {
+        "vi": "Thứ tự đỉnh quyết định sự tương ứng; hình nhìn giống nhau không phải chứng minh.",
+        "en": "Vertex order determines correspondence; similar-looking drawings are not proof."
+      }
+    ],
+    "formula": "AB=AC,\\ BM=CM,\\ AM=AM\\Rightarrow\\triangle ABM\\cong\\triangle ACM",
+    "examples": [
+      {
+        "title": {
+          "vi": "Tam giác có cạnh 3, 4, 5",
+          "en": "Sides 3, 4, 5"
+        },
+        "steps": [
+          {
+            "vi": "Cạnh lớn nhất là 5.",
+            "en": "The longest side is 5."
+          },
+          {
+            "vi": "3 + 4 > 5, các cạnh đều dương.",
+            "en": "3 + 4 > 5 and all lengths are positive."
+          },
+          {
+            "vi": "Ba đoạn tạo được tam giác.",
+            "en": "These lengths form a triangle."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "ABM và ACM",
+          "en": "ABM and ACM"
+        },
+        "steps": [
+          {
+            "vi": "AB = AC theo giả thiết.",
+            "en": "AB = AC by the given condition."
+          },
+          {
+            "vi": "BM = CM vì M là trung điểm BC; AM là cạnh chung.",
+            "en": "BM = CM because M bisects BC; AM is shared."
+          },
+          {
+            "vi": "Theo c.c.c, ABM bằng ACM với B tương ứng C.",
+            "en": "By SSS, ABM is congruent to ACM with B corresponding to C."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Vẽ tam giác cân ABC, M là trung điểm BC. Chứng minh hai tam giác ABM và ACM bằng nhau, rồi suy ra góc BMA = AMC. Tiêu chí: đủ ba cặp cạnh và đúng thứ tự đỉnh.",
+      "en": "Draw isosceles ABC with midpoint M of BC. Prove ABM and ACM congruent, then infer angle BMA equals AMC. Criteria: three side pairs and correct vertex order."
+    },
+    "summary": [
+      {
+        "vi": "Kiểm tra điều kiện tồn tại trước khi đo.",
+        "en": "Check existence before measuring."
+      },
+      {
+        "vi": "Viết rõ lý do cho từng cặp cạnh.",
+        "en": "Give a reason for each side pair."
+      },
+      {
+        "vi": "Không dùng kết luận làm giả thiết.",
+        "en": "Do not assume the conclusion."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "triangles-q1",
+      "triangles-q2",
+      "triangles-q3",
+      "triangles-q4",
+      "triangles-q5",
+      "triangles-q6",
+      "triangles-q7",
+      "triangles-q8"
+    ]
+  },
+  {
+    "id": "solids",
+    "topic": "7G07",
+    "grade": 7,
+    "strand": "geometry",
+    "title": {
+      "vi": "Hộp chữ nhật: từ hình trải đến thể tích",
+      "en": "Cuboids: from nets to volume"
+    },
+    "model": "solids",
+    "prerequisites": [],
+    "objectives": [
+      {
+        "vi": "Nhận diện sáu mặt của hộp",
+        "en": "Identify six faces of a cuboid"
+      },
+      {
+        "vi": "Tính diện tích và thể tích",
+        "en": "Calculate surface area and volume"
+      },
+      {
+        "vi": "Phân biệt đơn vị vuông và khối",
+        "en": "Distinguish square and cubic units"
+      }
+    ],
+    "warmup": {
+      "vi": "Hộp 4 × 3 × 2 cần bao nhiêu ô vuông để phủ kín và bao nhiêu khối đơn vị để lấp đầy?",
+      "en": "How many squares cover a 4 × 3 × 2 box, and how many unit cubes fill it?"
+    },
+    "discovery": {
+      "vi": "Xoay hộp, đổi kích thước rồi mở hình trải. Ghép các cặp mặt đối diện bằng nhau.",
+      "en": "Rotate the cuboid, change dimensions and open its net. Match equal opposite faces."
+    },
+    "theory": [
+      {
+        "vi": "Ba kích thước a,b,c đều dương và cùng đơn vị.",
+        "en": "All dimensions a,b,c are positive and use the same unit."
+      },
+      {
+        "vi": "Diện tích toàn phần cộng sáu mặt; thể tích đếm khối đơn vị.",
+        "en": "Surface area sums six faces; volume counts unit cubes."
+      },
+      {
+        "vi": "Hình trải là hình phẳng các mặt; không dùng cho hình cầu.",
+        "en": "A net unfolds faces into a plane; a sphere has no exact flat net."
+      }
+    ],
+    "formula": "S=2(ab+bc+ca),\\qquad V=abc",
+    "examples": [
+      {
+        "title": {
+          "vi": "Hộp 4 × 3 × 2 cm",
+          "en": "A 4 × 3 × 2 cm cuboid"
+        },
+        "steps": [
+          {
+            "vi": "Diện tích ba loại mặt: 12, 6, 8 cm².",
+            "en": "Three face areas: 12, 6, 8 cm²."
+          },
+          {
+            "vi": "Mỗi loại có hai mặt: S = 2(12 + 6 + 8) = 52 cm².",
+            "en": "Two of each: S = 2(12 + 6 + 8) = 52 cm²."
+          },
+          {
+            "vi": "V = 4 × 3 × 2 = 24 cm³.",
+            "en": "V = 4 × 3 × 2 = 24 cm³."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Gấp đôi mọi cạnh",
+          "en": "Double every edge"
+        },
+        "steps": [
+          {
+            "vi": "Mỗi tích hai cạnh tăng 4 lần.",
+            "en": "Each product of two edges becomes four times larger."
+          },
+          {
+            "vi": "Diện tích tăng 4 lần.",
+            "en": "Surface area becomes four times larger."
+          },
+          {
+            "vi": "Tích ba cạnh tăng 8 lần, nên thể tích tăng 8 lần.",
+            "en": "The product of three edges increases eightfold, so volume does too."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Thiết kế hộp quà không nắp với kích thước tự chọn. Tính lượng bìa không tính mép dán. Nêu vì sao không được dùng nguyên công thức hộp kín.",
+      "en": "Design an open-top gift box. Calculate card area excluding glue tabs, and explain why the closed-box formula must change."
+    },
+    "summary": [
+      {
+        "vi": "S và V đo hai đại lượng khác nhau.",
+        "en": "S and V measure different quantities."
+      },
+      {
+        "vi": "Đổi về cùng đơn vị trước khi nhân.",
+        "en": "Convert to one unit before multiplying."
+      },
+      {
+        "vi": "Hình trải phải đủ và đúng các mặt.",
+        "en": "A net needs the correct faces."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "solids-q1",
+      "solids-q2",
+      "solids-q3",
+      "solids-q4",
+      "solids-q5",
+      "solids-q6",
+      "solids-q7",
+      "solids-q8"
+    ]
+  },
+  {
+    "id": "data",
+    "topic": "7D01",
+    "grade": 7,
+    "strand": "data",
+    "title": {
+      "vi": "Dữ liệu kể được điều gì?",
+      "en": "What can data tell us?"
+    },
+    "model": "data",
+    "prerequisites": [
+      "proportion"
+    ],
+    "objectives": [
+      {
+        "vi": "Đọc và tạo biểu đồ từ bảng số liệu",
+        "en": "Read and build charts from tables"
+      },
+      {
+        "vi": "Tính tỉ lệ và số trung bình",
+        "en": "Calculate proportions and mean"
+      },
+      {
+        "vi": "Chọn loại biểu đồ phù hợp",
+        "en": "Choose an appropriate chart"
+      }
+    ],
+    "warmup": {
+      "vi": "Nhóm A có 12 bạn, B có 18 bạn. Có nên vẽ hai cột cao bằng nhau vì đều là một nhóm?",
+      "en": "Group A has 12 students and B has 18. Should both bars be equally tall because each is one group?"
+    },
+    "discovery": {
+      "vi": "Nhập các giá trị rồi đổi cột, đường, quạt. Giải thích khi nào nối các điểm là có ý nghĩa.",
+      "en": "Enter values and switch between bars, line and pie. Explain when connecting points is meaningful."
+    },
+    "theory": [
+      {
+        "vi": "Biểu đồ cần tiêu đề, nhãn và đơn vị; trục số phải nhất quán.",
+        "en": "A chart needs a title, labels and units, with a consistent scale."
+      },
+      {
+        "vi": "Biểu đồ quạt thể hiện các phần của tổng dương; tổng tỉ lệ bằng 100%.",
+        "en": "A pie chart shows parts of a positive total; percentages sum to 100%."
+      },
+      {
+        "vi": "Biểu đồ đường phù hợp khi thứ tự có ý nghĩa, ví dụ theo thời gian.",
+        "en": "A line chart suits meaningful order, such as time."
+      }
+    ],
+    "formula": "\\bar{x}=\\frac{x_1+\\cdots+x_n}{n},\\quad p_i=\\frac{x_i}{\\sum x_i}\\times100\\%",
+    "examples": [
+      {
+        "title": {
+          "vi": "Dữ liệu 4, 6, 8",
+          "en": "Data 4, 6, 8"
+        },
+        "steps": [
+          {
+            "vi": "Tổng là 18, có 3 giá trị.",
+            "en": "The sum is 18 with 3 values."
+          },
+          {
+            "vi": "Trung bình 18/3 = 6.",
+            "en": "The mean is 18/3 = 6."
+          },
+          {
+            "vi": "6 cùng đơn vị với các số liệu gốc.",
+            "en": "6 has the same unit as the original data."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "12 trên tổng 30",
+          "en": "12 out of 30"
+        },
+        "steps": [
+          {
+            "vi": "Tỉ lệ bằng 12/30 = 0,4.",
+            "en": "The proportion is 12/30 = 0.4."
+          },
+          {
+            "vi": "Đổi ra phần trăm: 40%.",
+            "en": "Convert to a percentage: 40%."
+          },
+          {
+            "vi": "Góc quạt 0,4 × 360° = 144°.",
+            "en": "The sector angle is 0.4 × 360° = 144°."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Dùng số liệu giả định số sách đọc trong 4 tháng: 3, 5, 4, 8. Vẽ biểu đồ, tính trung bình, nêu một nhận xét và một điều chưa thể kết luận.",
+      "en": "Use hypothetical monthly book counts: 3, 5, 4, 8. Plot, calculate the mean, and state one observation and one unsupported conclusion."
+    },
+    "summary": [
+      {
+        "vi": "Biểu đồ phải giữ đúng số liệu.",
+        "en": "Charts must preserve the data."
+      },
+      {
+        "vi": "Phần trăm dùng tổng làm mẫu.",
+        "en": "Percentages use the total as denominator."
+      },
+      {
+        "vi": "Không suy ra nguyên nhân chỉ từ xu hướng.",
+        "en": "A trend alone does not establish cause."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "data-q1",
+      "data-q2",
+      "data-q3",
+      "data-q4",
+      "data-q5",
+      "data-q6",
+      "data-q7",
+      "data-q8"
+    ]
+  },
+  {
+    "id": "identity",
+    "topic": "8A02",
+    "grade": 8,
+    "strand": "algebra",
+    "title": {
+      "vi": "Bình phương của một tổng",
+      "en": "The square of a sum"
+    },
+    "model": "identity",
+    "prerequisites": [
+      "fractions"
+    ],
+    "objectives": [
+      {
+        "vi": "Giải thích vì sao có hai phần ab",
+        "en": "Explain why two ab terms appear"
+      },
+      {
+        "vi": "Khai triển bình phương tổng và hiệu",
+        "en": "Expand squares of sums and differences"
+      },
+      {
+        "vi": "Phát hiện lỗi thiếu số hạng giữa",
+        "en": "Identify a missing middle term"
+      }
+    ],
+    "warmup": {
+      "vi": "Hình vuông cạnh a+b có diện tích a²+b² hay còn phần nào khác?",
+      "en": "Does a square of side a+b have area a²+b², or are parts missing?"
+    },
+    "discovery": {
+      "vi": "Kéo a=4, b=2. Đọc diện tích bốn miền: 16, 8, 8, 4. So sánh tổng với 6².",
+      "en": "Set a=4, b=2. Read four areas: 16, 8, 8, 4. Compare their sum with 6²."
+    },
+    "theory": [
+      {
+        "vi": "Phân phối (a+b)(a+b) cho bốn tích: a², ab, ba, b².",
+        "en": "Distributing (a+b)(a+b) gives a², ab, ba, b²."
+      },
+      {
+        "vi": "Vì ab=ba, hai số hạng giữa gộp thành 2ab.",
+        "en": "Because ab=ba, the middle terms combine to 2ab."
+      },
+      {
+        "vi": "Mô hình diện tích dùng độ dài dương; đẳng thức đúng với mọi số thực, kể cả số âm.",
+        "en": "The area model uses positive lengths; the identity holds for all real numbers, including negatives."
+      }
+    ],
+    "formula": "(a+b)^2=a^2+2ab+b^2",
+    "examples": [
+      {
+        "title": {
+          "vi": "(x+3)²",
+          "en": "(x+3)²"
+        },
+        "steps": [
+          {
+            "vi": "a=x, b=3.",
+            "en": "Set a=x, b=3."
+          },
+          {
+            "vi": "Số hạng giữa: 2 × x × 3 = 6x.",
+            "en": "The middle term is 2 × x × 3 = 6x."
+          },
+          {
+            "vi": "Kết quả: x² + 6x + 9.",
+            "en": "Result: x² + 6x + 9."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "(2x−1)²",
+          "en": "(2x−1)²"
+        },
+        "steps": [
+          {
+            "vi": "Xem là (a+b)² với a=2x, b=−1.",
+            "en": "Use (a+b)² with a=2x, b=−1."
+          },
+          {
+            "vi": "a²=4x², 2ab=−4x, b²=1.",
+            "en": "a²=4x², 2ab=−4x, b²=1."
+          },
+          {
+            "vi": "Kết quả 4x² − 4x + 1.",
+            "en": "Result: 4x² − 4x + 1."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Một sân vuông cạnh x m được mở rộng thêm 2 m mỗi chiều. Tìm diện tích tăng thêm; giải thích bằng hai dải hình chữ nhật và một ô góc.",
+      "en": "A square courtyard of side x m grows by 2 m in both dimensions. Find the extra area and explain it using two strips and one corner square."
+    },
+    "summary": [
+      {
+        "vi": "Không bỏ số hạng 2ab.",
+        "en": "Keep the 2ab term."
+      },
+      {
+        "vi": "Bình phương số âm là số không âm.",
+        "en": "The square of a negative is nonnegative."
+      },
+      {
+        "vi": "Thử một giá trị giúp bác bỏ đẳng thức sai.",
+        "en": "A single counterexample can disprove a false identity."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "identity-q1",
+      "identity-q2",
+      "identity-q3",
+      "identity-q4",
+      "identity-q5",
+      "identity-q6",
+      "identity-q7",
+      "identity-q8"
+    ]
+  },
+  {
+    "id": "equation",
+    "topic": "8A05",
+    "grade": 8,
+    "strand": "algebra",
+    "title": {
+      "vi": "Phương trình: giữ hai vế cân bằng",
+      "en": "Equations: keep both sides balanced"
+    },
+    "model": "equation",
+    "prerequisites": [
+      "integers"
+    ],
+    "objectives": [
+      {
+        "vi": "Biến đổi tương đương hai vế",
+        "en": "Apply equivalent operations to both sides"
+      },
+      {
+        "vi": "Giải ax+b=c khi a khác 0",
+        "en": "Solve ax+b=c with nonzero a"
+      },
+      {
+        "vi": "Thử lại nghiệm trong đề ban đầu",
+        "en": "Check a solution in the original equation"
+      }
+    ],
+    "warmup": {
+      "vi": "Cân đang bằng nhau; bỏ 3 vật ở một bên có còn cân bằng không?",
+      "en": "A balance is level. If you remove three objects from only one side, will it stay level?"
+    },
+    "discovery": {
+      "vi": "Chọn phương trình, thử nghiệm x và quan sát hai vế; mở từng phép biến đổi.",
+      "en": "Choose an equation, test x and compare both sides; reveal transformations one at a time."
+    },
+    "theory": [
+      {
+        "vi": "Cộng hoặc trừ cùng một số ở hai vế giữ tập nghiệm.",
+        "en": "Adding or subtracting the same number on both sides preserves solutions."
+      },
+      {
+        "vi": "Nhân hoặc chia hai vế với cùng số khác 0 giữ tập nghiệm.",
+        "en": "Multiply or divide both sides by the same nonzero number."
+      },
+      {
+        "vi": "Khi a=0, xét b=c: vô số nghiệm nếu đúng, vô nghiệm nếu sai.",
+        "en": "If a=0, compare b and c: infinitely many solutions if equal, otherwise none."
+      }
+    ],
+    "formula": "ax+b=c\\Rightarrow x=\\frac{c-b}{a}\\quad(a\\ne0)",
+    "examples": [
+      {
+        "title": {
+          "vi": "3x + 2 = 14",
+          "en": "3x + 2 = 14"
+        },
+        "steps": [
+          {
+            "vi": "Trừ 2 ở cả hai vế: 3x = 12.",
+            "en": "Subtract 2 from both sides: 3x = 12."
+          },
+          {
+            "vi": "Chia cả hai vế cho 3: x = 4.",
+            "en": "Divide both sides by 3: x = 4."
+          },
+          {
+            "vi": "Thử: 3 × 4 + 2 = 14.",
+            "en": "Check: 3 × 4 + 2 = 14."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "2(x−3) = 10",
+          "en": "2(x−3) = 10"
+        },
+        "steps": [
+          {
+            "vi": "Chia hai vế cho 2: x−3=5.",
+            "en": "Divide both sides by 2: x−3=5."
+          },
+          {
+            "vi": "Cộng 3 vào hai vế: x=8.",
+            "en": "Add 3 to both sides: x=8."
+          },
+          {
+            "vi": "Thử: 2(8−3)=10.",
+            "en": "Check: 2(8−3)=10."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Giả định thuê xe có phí đầu 20 nghìn và 8 nghìn mỗi giờ, tổng 60 nghìn. Lập phương trình, tìm số giờ và nêu điều kiện của ẩn.",
+      "en": "Suppose a rental costs VND 20,000 plus VND 8,000 per hour, totalling VND 60,000. Form an equation, solve and state the variable condition."
+    },
+    "summary": [
+      {
+        "vi": "Làm cùng phép biến đổi ở hai vế.",
+        "en": "Apply the same operation on both sides."
+      },
+      {
+        "vi": "Không chia cho 0.",
+        "en": "Never divide by zero."
+      },
+      {
+        "vi": "Nghiệm cần thỏa mãn phương trình gốc.",
+        "en": "A solution must satisfy the original equation."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "equation-q1",
+      "equation-q2",
+      "equation-q3",
+      "equation-q4",
+      "equation-q5",
+      "equation-q6",
+      "equation-q7",
+      "equation-q8"
+    ]
+  },
+  {
+    "id": "pythagoras",
+    "topic": "8G02",
+    "grade": 8,
+    "strand": "geometry",
+    "title": {
+      "vi": "Pythagore: tìm đúng cạnh huyền",
+      "en": "Pythagoras: identify the hypotenuse"
+    },
+    "model": "pythagoras",
+    "prerequisites": [
+      "triangles"
+    ],
+    "objectives": [
+      {
+        "vi": "Nhận diện cạnh đối diện góc vuông",
+        "en": "Identify the side opposite the right angle"
+      },
+      {
+        "vi": "Tính cạnh còn lại trong tam giác vuông",
+        "en": "Calculate a missing right-triangle side"
+      },
+      {
+        "vi": "Kiểm tra định lý đảo với cạnh lớn nhất",
+        "en": "Apply the converse using the longest side"
+      }
+    ],
+    "warmup": {
+      "vi": "Thang cách tường 3 m, chạm tường cao 4 m. Chiều dài thang là 7 m hay 5 m?",
+      "en": "A ladder is 3 m from a wall and reaches 4 m up. Is the ladder 7 m or 5 m long?"
+    },
+    "discovery": {
+      "vi": "Thay hai cạnh góc vuông. So sánh diện tích ba hình vuông, rồi giải thích vì sao số đo chỉ minh họa.",
+      "en": "Change the legs. Compare the three square areas and explain why measurements only illustrate the theorem."
+    },
+    "theory": [
+      {
+        "vi": "Trong tam giác vuông, cạnh huyền đối diện góc vuông và dài nhất.",
+        "en": "In a right triangle, the hypotenuse is opposite the right angle and is longest."
+      },
+      {
+        "vi": "Bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông.",
+        "en": "The hypotenuse squared equals the sum of the leg squares."
+      },
+      {
+        "vi": "Định lý đảo: với tam giác có cạnh lớn nhất c, a²+b²=c² suy ra góc đối diện c vuông.",
+        "en": "Converse: for a triangle whose longest side is c, a²+b²=c² makes the opposite angle right."
+      }
+    ],
+    "formula": "a^2+b^2=c^2",
+    "examples": [
+      {
+        "title": {
+          "vi": "Hai cạnh góc vuông 6 và 8",
+          "en": "Legs 6 and 8"
+        },
+        "steps": [
+          {
+            "vi": "c² = 6² + 8² = 36 + 64 = 100.",
+            "en": "c² = 6² + 8² = 36 + 64 = 100."
+          },
+          {
+            "vi": "Độ dài dương nên c = √100 = 10.",
+            "en": "Length is positive, so c = √100 = 10."
+          },
+          {
+            "vi": "Kiểm tra 10 lớn hơn cả 6 và 8.",
+            "en": "Check that 10 exceeds both 6 and 8."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Cạnh huyền 13, một cạnh 5",
+          "en": "Hypotenuse 13, one leg 5"
+        },
+        "steps": [
+          {
+            "vi": "Cạnh cần tìm b thỏa b² + 5² = 13².",
+            "en": "The unknown b satisfies b² + 5² = 13²."
+          },
+          {
+            "vi": "b² = 169 − 25 = 144.",
+            "en": "b² = 169 − 25 = 144."
+          },
+          {
+            "vi": "b = 12; không cộng 169 và 25.",
+            "en": "b = 12; do not add 169 and 25."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Đo đường chéo hình chữ nhật dài 12 m, rộng 5 m (số liệu giả định). Tính và nêu giả thiết góc vuông; thảo luận sai số đo thực tế.",
+      "en": "Find the diagonal of a hypothetical 12 m by 5 m rectangle. State the right-angle assumption and discuss real measurement error."
+    },
+    "summary": [
+      {
+        "vi": "Đặt c ở cạnh huyền trước khi tính.",
+        "en": "Identify c as the hypotenuse first."
+      },
+      {
+        "vi": "Lấy căn để chuyển từ bình phương về độ dài.",
+        "en": "Take a square root to recover length."
+      },
+      {
+        "vi": "Mô phỏng không thay thế chứng minh.",
+        "en": "Simulation is not a proof."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "pythagoras-q1",
+      "pythagoras-q2",
+      "pythagoras-q3",
+      "pythagoras-q4",
+      "pythagoras-q5",
+      "pythagoras-q6",
+      "pythagoras-q7",
+      "pythagoras-q8"
+    ]
+  },
+  {
+    "id": "linear",
+    "topic": "8A06",
+    "grade": 8,
+    "strand": "algebra",
+    "title": {
+      "vi": "Đồ thị y = ax + b",
+      "en": "Graphs of y = ax + b"
+    },
+    "model": "graph",
+    "prerequisites": [
+      "equation"
+    ],
+    "objectives": [
+      {
+        "vi": "Đọc tọa độ và tính giá trị hàm số",
+        "en": "Read coordinates and evaluate a function"
+      },
+      {
+        "vi": "Giải thích vai trò a và b",
+        "en": "Explain the roles of a and b"
+      },
+      {
+        "vi": "Vẽ đường thẳng qua hai điểm",
+        "en": "Draw a line through two points"
+      }
+    ],
+    "warmup": {
+      "vi": "Hai xe có cùng phí mở cửa nhưng giá mỗi km khác nhau. Đường nào dốc hơn?",
+      "en": "Two taxis have the same starting fee but different per-kilometre rates. Which graph is steeper?"
+    },
+    "discovery": {
+      "vi": "Giữ b rồi đổi a; giữ a rồi đổi b. Ghi lại điều thay đổi và điều không đổi.",
+      "en": "Hold b fixed and vary a, then reverse. Record what changes and what stays."
+    },
+    "theory": [
+      {
+        "vi": "Với y=ax+b, b là tung độ tại x=0.",
+        "en": "For y=ax+b, b is y at x=0."
+      },
+      {
+        "vi": "Khi x tăng 1, y thay đổi a; a là hệ số góc.",
+        "en": "When x increases by 1, y changes by a: the slope."
+      },
+      {
+        "vi": "a=0 cho đường ngang; hàm bậc nhất theo định nghĩa yêu cầu a khác 0.",
+        "en": "a=0 gives a horizontal line; a first-degree function requires a nonzero a."
+      }
+    ],
+    "formula": "y=ax+b",
+    "examples": [
+      {
+        "title": {
+          "vi": "y=2x+1 tại x=3",
+          "en": "y=2x+1 at x=3"
+        },
+        "steps": [
+          {
+            "vi": "Thay x=3 vào biểu thức.",
+            "en": "Substitute x=3."
+          },
+          {
+            "vi": "y=2×3+1=7.",
+            "en": "y=2×3+1=7."
+          },
+          {
+            "vi": "Điểm (3;7) nằm trên đồ thị.",
+            "en": "The point (3,7) lies on the graph."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Đường qua (0;2), (2;6)",
+          "en": "Line through (0,2), (2,6)"
+        },
+        "steps": [
+          {
+            "vi": "Từ x=0 suy ra b=2.",
+            "en": "At x=0, b=2."
+          },
+          {
+            "vi": "a=(6−2)/(2−0)=2.",
+            "en": "a=(6−2)/(2−0)=2."
+          },
+          {
+            "vi": "Phương trình y=2x+2.",
+            "en": "The equation is y=2x+2."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Giả định chi phí y (nghìn đồng) = 10x + 20, x là số km không âm. Vẽ đồ thị, tính cho 5 km và giải thích vì sao không dùng x âm.",
+      "en": "Suppose cost y in thousands of VND equals 10x+20 for nonnegative kilometres x. Plot, evaluate at 5 km and explain the domain."
+    },
+    "summary": [
+      {
+        "vi": "a đo mức thay đổi, b là giá trị ban đầu.",
+        "en": "a measures change; b is the initial value."
+      },
+      {
+        "vi": "Ghi thứ tự (x;y).",
+        "en": "Keep coordinate order (x,y)."
+      },
+      {
+        "vi": "Bối cảnh có thể giới hạn miền x.",
+        "en": "Context may restrict the domain of x."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "linear-q1",
+      "linear-q2",
+      "linear-q3",
+      "linear-q4",
+      "linear-q5",
+      "linear-q6",
+      "linear-q7",
+      "linear-q8"
+    ]
+  },
+  {
+    "id": "systems",
+    "topic": "9A01",
+    "grade": 9,
+    "strand": "algebra",
+    "title": {
+      "vi": "Hệ phương trình và giao điểm",
+      "en": "Systems and intersections"
+    },
+    "model": "systems",
+    "prerequisites": [
+      "linear"
+    ],
+    "objectives": [
+      {
+        "vi": "Kiểm tra một cặp số có là nghiệm hệ",
+        "en": "Check whether a pair solves a system"
+      },
+      {
+        "vi": "Giải hệ bằng cộng đại số",
+        "en": "Solve by elimination"
+      },
+      {
+        "vi": "Phân biệt một, không và vô số nghiệm",
+        "en": "Distinguish one, no and infinitely many solutions"
+      }
+    ],
+    "warmup": {
+      "vi": "Hai đường thẳng luôn cắt nhau đúng một điểm không?",
+      "en": "Do two lines always intersect at exactly one point?"
+    },
+    "discovery": {
+      "vi": "Thay hệ số góc và tung độ gốc của hai đường. Quan sát cắt nhau, song song và trùng nhau.",
+      "en": "Vary slopes and intercepts. Observe intersecting, parallel and coincident lines."
+    },
+    "theory": [
+      {
+        "vi": "Nghiệm hệ phải thỏa đồng thời cả hai phương trình.",
+        "en": "A solution must satisfy both equations simultaneously."
+      },
+      {
+        "vi": "Cộng hai phương trình để loại một ẩn khi các hệ số đối nhau.",
+        "en": "Add equations to eliminate a variable with opposite coefficients."
+      },
+      {
+        "vi": "Hai đường trùng nhau có vô số nghiệm; hai đường song song phân biệt vô nghiệm.",
+        "en": "Coincident lines have infinitely many solutions; distinct parallel lines have none."
+      }
+    ],
+    "formula": "\\begin{cases}x+y=7\\\\x-y=1\\end{cases}\\Rightarrow(x,y)=(4,3)",
+    "examples": [
+      {
+        "title": {
+          "vi": "x+y=7, x−y=1",
+          "en": "x+y=7, x−y=1"
+        },
+        "steps": [
+          {
+            "vi": "Cộng hai phương trình: 2x=8.",
+            "en": "Add the equations: 2x=8."
+          },
+          {
+            "vi": "x=4; thay vào x+y=7 được y=3.",
+            "en": "x=4; substitute into x+y=7 to get y=3."
+          },
+          {
+            "vi": "Kiểm tra 4+3=7 và 4−3=1.",
+            "en": "Check 4+3=7 and 4−3=1."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "y=2x+1 và y=−x+7",
+          "en": "y=2x+1 and y=−x+7"
+        },
+        "steps": [
+          {
+            "vi": "Tại giao điểm: 2x+1=−x+7.",
+            "en": "At the intersection: 2x+1=−x+7."
+          },
+          {
+            "vi": "3x=6 nên x=2.",
+            "en": "3x=6 so x=2."
+          },
+          {
+            "vi": "y=5; giao điểm (2;5).",
+            "en": "y=5; the intersection is (2,5)."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Giả định 10 vé gồm vé 20 nghìn và 30 nghìn, tổng 240 nghìn. Lập hệ, giải và kiểm tra số vé là số nguyên không âm.",
+      "en": "Suppose ten tickets cost either VND 20,000 or VND 30,000, totalling VND 240,000. Form a system and check nonnegative integer counts."
+    },
+    "summary": [
+      {
+        "vi": "Nghiệm là một cặp số đúng thứ tự.",
+        "en": "A solution is an ordered pair."
+      },
+      {
+        "vi": "Kiểm tra cả hai phương trình.",
+        "en": "Check both equations."
+      },
+      {
+        "vi": "Đường song song phân biệt không có giao điểm.",
+        "en": "Distinct parallel lines do not intersect."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "systems-q1",
+      "systems-q2",
+      "systems-q3",
+      "systems-q4",
+      "systems-q5",
+      "systems-q6",
+      "systems-q7",
+      "systems-q8"
+    ]
+  },
+  {
+    "id": "quadratic",
+    "topic": "9A06",
+    "grade": 9,
+    "strand": "algebra",
+    "title": {
+      "vi": "Phương trình bậc hai: đồ thị và nghiệm",
+      "en": "Quadratics: graphs and roots"
+    },
+    "model": "quadratic",
+    "prerequisites": [
+      "equation"
+    ],
+    "objectives": [
+      {
+        "vi": "Tính biệt thức và số nghiệm thực",
+        "en": "Calculate the discriminant and count real roots"
+      },
+      {
+        "vi": "Giải phương trình bậc hai",
+        "en": "Solve a quadratic equation"
+      },
+      {
+        "vi": "Kiểm tra nghiệm bằng thay số và Viète",
+        "en": "Check roots by substitution and Vieta"
+      }
+    ],
+    "warmup": {
+      "vi": "Parabol có thể không cắt trục hoành không? Điều đó nói gì về nghiệm thực?",
+      "en": "Can a parabola miss the x-axis? What does that say about real roots?"
+    },
+    "discovery": {
+      "vi": "Thay a,b,c và quan sát Δ cùng giao điểm. Phân biệt tiếp xúc và hai giao điểm.",
+      "en": "Vary a,b,c and observe Δ and intersections. Distinguish tangency from two crossings."
+    },
+    "theory": [
+      {
+        "vi": "Phương trình ax²+bx+c=0 là bậc hai khi a khác 0.",
+        "en": "ax²+bx+c=0 is quadratic when a is nonzero."
+      },
+      {
+        "vi": "Δ=b²−4ac: dương có hai nghiệm thực; bằng 0 có nghiệm kép; âm không có nghiệm thực.",
+        "en": "Δ=b²−4ac: positive gives two real roots; zero a repeated root; negative no real roots."
+      },
+      {
+        "vi": "Nếu có hai nghiệm kể cả kép, tổng = −b/a, tích = c/a.",
+        "en": "For real roots including a repeated pair, the sum is −b/a and product c/a."
+      }
+    ],
+    "formula": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+    "examples": [
+      {
+        "title": {
+          "vi": "x²−5x+6=0",
+          "en": "x²−5x+6=0"
+        },
+        "steps": [
+          {
+            "vi": "a=1, b=−5, c=6; Δ=25−24=1.",
+            "en": "a=1, b=−5, c=6; Δ=25−24=1."
+          },
+          {
+            "vi": "x=(5±1)/2, nên x=2 hoặc 3.",
+            "en": "x=(5±1)/2, so x=2 or 3."
+          },
+          {
+            "vi": "Tổng 5, tích 6; thay lại đều thỏa.",
+            "en": "Sum 5 and product 6; substitution confirms both."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "x²+4x+4=0",
+          "en": "x²+4x+4=0"
+        },
+        "steps": [
+          {
+            "vi": "Δ=4²−4×1×4=0.",
+            "en": "Δ=4²−4×1×4=0."
+          },
+          {
+            "vi": "Nghiệm kép x=−4/2=−2.",
+            "en": "The repeated root is x=−4/2=−2."
+          },
+          {
+            "vi": "(x+2)²=0 cũng cho x=−2.",
+            "en": "The form (x+2)²=0 also gives x=−2."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Hình chữ nhật có chiều rộng x>0, chiều dài x+3 và diện tích 40. Lập phương trình, tìm cả hai nghiệm rồi loại nghiệm không phù hợp.",
+      "en": "A rectangle has width x>0, length x+3 and area 40. Form an equation, find both roots, then reject the invalid length."
+    },
+    "summary": [
+      {
+        "vi": "Ghi đúng dấu b khi thay công thức.",
+        "en": "Keep the sign of b when substituting."
+      },
+      {
+        "vi": "Phân biệt nghiệm đại số và điều kiện thực tế.",
+        "en": "Distinguish algebraic roots from contextual constraints."
+      },
+      {
+        "vi": "Đồ thị minh họa, tính toán kiểm chứng.",
+        "en": "Graphs illustrate; calculations verify."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "quadratic-q1",
+      "quadratic-q2",
+      "quadratic-q3",
+      "quadratic-q4",
+      "quadratic-q5",
+      "quadratic-q6",
+      "quadratic-q7",
+      "quadratic-q8"
+    ]
+  },
+  {
+    "id": "trigonometry",
+    "topic": "9G01",
+    "grade": 9,
+    "strand": "geometry",
+    "title": {
+      "vi": "Đo chiều cao bằng lượng giác",
+      "en": "Measuring height with trigonometry"
+    },
+    "model": "trigonometry",
+    "prerequisites": [
+      "pythagoras"
+    ],
+    "objectives": [
+      {
+        "vi": "Chọn cạnh đối, kề và huyền theo góc",
+        "en": "Identify opposite, adjacent and hypotenuse relative to an angle"
+      },
+      {
+        "vi": "Dùng tan để tính chiều cao",
+        "en": "Use tangent to find height"
+      },
+      {
+        "vi": "Nêu giả thiết và sai số đo",
+        "en": "State assumptions and measurement error"
+      }
+    ],
+    "warmup": {
+      "vi": "Đứng cách cây 10 m, ngắm đỉnh góc 45°. Chiều cao cây có đúng 10 m nếu mắt cao 1,5 m?",
+      "en": "Standing 10 m from a tree, the elevation is 45°. Is the tree exactly 10 m tall if your eyes are 1.5 m above the ground?"
+    },
+    "discovery": {
+      "vi": "Thay góc ngẩng, khoảng cách và độ cao mắt. Đọc phần chiều cao phía trên mắt và tổng chiều cao.",
+      "en": "Vary elevation, distance and eye height. Compare height above eye level with total height."
+    },
+    "theory": [
+      {
+        "vi": "Với góc nhọn trong tam giác vuông: sin=đối/huyền, cos=kề/huyền, tan=đối/kề.",
+        "en": "For an acute angle in a right triangle: sin=opposite/hypotenuse, cos=adjacent/hypotenuse, tan=opposite/adjacent."
+      },
+      {
+        "vi": "Mặt đất ngang và vật thẳng đứng cho H=d·tan(α)+h_mắt.",
+        "en": "Level ground and a vertical object give H=d·tan(α)+eye height."
+      },
+      {
+        "vi": "Góc đo bằng độ; sai số góc và khoảng cách đều ảnh hưởng kết quả.",
+        "en": "Angles are in degrees; angle and distance errors both affect the estimate."
+      }
+    ],
+    "formula": "H=d\\tan\\alpha+h_{\\text{eye}}",
+    "examples": [
+      {
+        "title": {
+          "vi": "d=10 m, α=45°, mắt cao 1,5 m",
+          "en": "d=10 m, α=45°, eye height 1.5 m"
+        },
+        "steps": [
+          {
+            "vi": "tan45°=1.",
+            "en": "tan45°=1."
+          },
+          {
+            "vi": "Phần trên mắt: 10×1=10 m.",
+            "en": "Height above the eyes: 10×1=10 m."
+          },
+          {
+            "vi": "Cộng 1,5 m: H=11,5 m.",
+            "en": "Add 1.5 m: H=11.5 m."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Tam giác cạnh đối 3, kề 4",
+          "en": "Opposite 3, adjacent 4"
+        },
+        "steps": [
+          {
+            "vi": "Cạnh huyền √(3²+4²)=5.",
+            "en": "Hypotenuse √(3²+4²)=5."
+          },
+          {
+            "vi": "sinα=3/5, cosα=4/5.",
+            "en": "sinα=3/5, cosα=4/5."
+          },
+          {
+            "vi": "tanα=3/4, không phải 3/5.",
+            "en": "tanα=3/4, not 3/5."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Lập kế hoạch đo một vật trong sân trường, không cần leo trèo. Chọn vị trí an toàn, ghi giả thiết, đo nhiều lần và báo cáo khoảng kết quả thay vì số quá chính xác.",
+      "en": "Plan to measure a schoolyard object without climbing. Choose a safe spot, state assumptions, repeat measurements and report a range rather than false precision."
+    },
+    "summary": [
+      {
+        "vi": "Đặt tên cạnh theo góc đang xét.",
+        "en": "Name sides relative to the chosen angle."
+      },
+      {
+        "vi": "Nhớ cộng độ cao mắt.",
+        "en": "Remember eye height."
+      },
+      {
+        "vi": "Nêu đơn vị, giả thiết và sai số.",
+        "en": "State units, assumptions and uncertainty."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "trigonometry-q1",
+      "trigonometry-q2",
+      "trigonometry-q3",
+      "trigonometry-q4",
+      "trigonometry-q5",
+      "trigonometry-q6",
+      "trigonometry-q7",
+      "trigonometry-q8"
+    ]
+  },
+  {
+    "id": "circles",
+    "topic": "9G04",
+    "grade": 9,
+    "strand": "geometry",
+    "title": {
+      "vi": "Góc ở tâm và góc nội tiếp",
+      "en": "Central and inscribed angles"
+    },
+    "model": "circle",
+    "prerequisites": [
+      "triangles"
+    ],
+    "objectives": [
+      {
+        "vi": "Nhận biết hai loại góc theo vị trí đỉnh",
+        "en": "Identify angle types from vertex location"
+      },
+      {
+        "vi": "Dùng quan hệ cùng chắn một cung",
+        "en": "Use angles subtending the same arc"
+      },
+      {
+        "vi": "Tính độ dài cung và diện tích quạt",
+        "en": "Calculate arc length and sector area"
+      }
+    ],
+    "warmup": {
+      "vi": "Cùng nhìn hai đầu dây cung, người đứng ở tâm và người đứng trên đường tròn thấy góc bằng nhau không?",
+      "en": "Looking at the same chord endpoints, do an observer at the centre and one on the circle see equal angles?"
+    },
+    "discovery": {
+      "vi": "Di chuyển điểm P trên cung lớn, giữ A và B. Quan sát góc APB không đổi; không đặt P trùng A hoặc B.",
+      "en": "Move P along the major arc while A and B stay fixed. Observe constant APB; keep P away from A and B."
+    },
+    "theory": [
+      {
+        "vi": "Góc ở tâm có đỉnh tại O; góc nội tiếp có đỉnh trên đường tròn và hai cạnh chứa dây.",
+        "en": "A central angle has vertex O; an inscribed angle has its vertex on the circle and sides along chords."
+      },
+      {
+        "vi": "Góc nội tiếp bằng nửa số đo cung bị chắn, là cung không chứa đỉnh góc.",
+        "en": "An inscribed angle is half its intercepted arc, which excludes its vertex."
+      },
+      {
+        "vi": "Cung n độ chiếm n/360 đường tròn; dùng cùng tỉ phần cho độ dài cung và diện tích quạt.",
+        "en": "An n-degree arc occupies n/360 of a full turn; use this fraction for arc length and sector area."
+      }
+    ],
+    "formula": "\\angle APB=\\frac12\\angle AOB,\\quad l=\\frac{n}{360}\\,2\\pi r",
+    "examples": [
+      {
+        "title": {
+          "vi": "Góc ở tâm 80°",
+          "en": "Central angle 80°"
+        },
+        "steps": [
+          {
+            "vi": "Chọn góc nội tiếp chắn đúng cung AB đang xét.",
+            "en": "Choose an inscribed angle intercepting the same arc AB."
+          },
+          {
+            "vi": "Số đo bằng một nửa 80°.",
+            "en": "Its measure is half of 80°."
+          },
+          {
+            "vi": "Góc nội tiếp = 40°.",
+            "en": "The inscribed angle is 40°."
+          }
+        ]
+      },
+      {
+        "title": {
+          "vi": "Quạt r=6, góc 60°",
+          "en": "Sector r=6, angle 60°"
+        },
+        "steps": [
+          {
+            "vi": "Tỉ phần 60/360=1/6.",
+            "en": "The fraction is 60/360=1/6."
+          },
+          {
+            "vi": "Độ dài cung = (1/6)×2π×6 = 2π.",
+            "en": "Arc length = (1/6)×2π×6 = 2π."
+          },
+          {
+            "vi": "Diện tích quạt = (1/6)×π×36 = 6π.",
+            "en": "Sector area = (1/6)×π×36 = 6π."
+          }
+        ]
+      }
+    ],
+    "application": {
+      "vi": "Thiết kế một quạt giấy bán kính 12 cm, góc 120°. Tính diện tích và độ dài mép cong bằng π, rồi xấp xỉ. Phân biệt mép cong với chu vi toàn quạt.",
+      "en": "Design a paper sector of radius 12 cm and angle 120°. Find area and curved-edge length in terms of π, then approximate. Distinguish arc length from full perimeter."
+    },
+    "summary": [
+      {
+        "vi": "Đúng cung bị chắn mới dùng được hệ thức.",
+        "en": "Use the correct intercepted arc."
+      },
+      {
+        "vi": "Không suy ra góc chỉ từ hình vẽ.",
+        "en": "Do not infer angles from appearance alone."
+      },
+      {
+        "vi": "Độ dài dùng đơn vị dài, diện tích dùng đơn vị vuông.",
+        "en": "Use length units for arcs and square units for areas."
+      }
+    ],
+    "duration": 40,
+    "author": {
+      "vi": "MathBridge AI — bản biên soạn có AI hỗ trợ",
+      "en": "MathBridge AI — AI-assisted original draft"
+    },
+    "source": {
+      "vi": "Nội dung tự biên soạn theo khung đề án 2.0; chưa được giáo viên đối chiếu chương trình.",
+      "en": "Original content based on the 2.0 project outline; curriculum alignment awaits teacher review."
+    },
+    "updated": "2026-12-11",
+    "reviewStatus": "pending",
+    "difficulty": "foundation",
+    "license": "CC BY 4.0",
+    "quiz": [
+      "circles-q1",
+      "circles-q2",
+      "circles-q3",
+      "circles-q4",
+      "circles-q5",
+      "circles-q6",
+      "circles-q7",
+      "circles-q8"
+    ]
+  }
+]
